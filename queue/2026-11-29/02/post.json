@@ -1,0 +1,83 @@
+{
+  "id": "2026-11-29-02",
+  "date": "2026-11-29",
+  "slot": null,
+  "reel_slot": 5,
+  "title": "X adds its first parental controls for teens 13-17; parent and teen must both agree to link",
+  "category": "apps",
+  "variety_exception": "TechCrunch is cited only for one background fact from a 2024 guide; this story's news sources are Engadget and Gizmodo.",
+  "tags": {
+    "headline": "catch",
+    "end": "question",
+    "lane": "news"
+  },
+  "scores": {
+    "hook": 8,
+    "surprise": 8,
+    "emotion": 7,
+    "shareability": 8,
+    "talkability": 9,
+    "no_context": 9,
+    "freshness": 7
+  },
+  "sources": [
+    {
+      "name": "Engadget",
+      "url": "https://www.engadget.com/2329049/x-is-adding-its-first-ever-parental-controls/"
+    },
+    {
+      "name": "Gizmodo",
+      "url": "https://gizmodo.com/x-rolls-out-parental-controls-also-admits-that-its-not-designed-for-or-promoted-to-children-2000845950"
+    },
+    {
+      "name": "TechCrunch (2024 guide)",
+      "url": "https://techcrunch.com/2024/07/06/how-to-set-up-parental-controls-on-facebook-snapchat-tiktok-and-more-popular-sites"
+    }
+  ],
+  "verification": "Engadget and Gizmodo (Nov 26-27, 2026), TechCrunch (Ram Iyer, Nov 26): X introduced its first parental controls for ages 13-17. X's words: 'Linking starts with the parent or guardian and finishes with the teen. Both users have to agree.' Teen accounts default to protected mode, sensitive media restricted, targeted ads blocked. Parents can see weekly time on X and set daily limits, approve new followers, limit For You to followed accounts, filter words, choose who can DM, see which accounts the teen chats with but not the messages; cannot read DMs, see search history or post as the teen; up to five teens per parent. Teens can see the restrictions on their accounts. X safety head Michael O'Herlihy quote. TechCrunch July 2024 guide: X was the only platform on its list with no parental controls. Gizmodo: X says it is not designed for or promoted to children. 'About 20 years' = Twitter launched 2006 (TechCrunch headline). Claim check: 'first' is the outlets' wording ('first-ever'); older under-16 video restriction form on X help pages exists, so slide says 'real parental controls' is avoided and uses 'X now has parental controls' + 2024 guide wording. Musk owns X (bought Twitter in October 2022; widely reported).",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "APPS",
+      "headline": "Parents finally got controls on X. Teens have to agree.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Twitter_Headquarters_in_San_Francisco-L1001299.jpg/3840px-Twitter_Headquarters_in_San_Francisco-L1001299.jpg",
+        "credit": "Photo: Twitter's former headquarters in San Francisco. Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "X now has parental controls for ages 13 to 17.\nThe catch, in X's own words: \"Linking starts with the parent or guardian and finishes with the teen. Both users have to agree.\"",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Adolescents_en_promenade_sur_la_Seudre_%281%29.JPG/3840px-Adolescents_en_promenade_sur_la_Seudre_%281%29.JPG",
+        "credit": "Illustrative photo: teenagers in France. Wikimedia Commons, CC BY 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "text": "Once linked, parents can set daily time limits, approve new followers and pick who can message their teen.\nThey can see who their teen chats with. Not what they say."
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "Teen accounts now start in \"protected mode\": sensitive media restricted, targeted ads blocked.\nX, owned by Elon Musk, was late. In 2024 it was the only app on TechCrunch's list of big platforms with no parental controls.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Elon_Musk_Brazil_2022.png/1920px-Elon_Musk_Brazil_2022.png",
+        "credit": "Photo: Elon Musk, owner of X, in Brazil in 2022. Wikimedia Commons, CC BY 2.0"
+      }
+    },
+    {
+      "type": "end",
+      "text": "Teens can see every limit placed on their account.\nOne parent can link up to five teens.\nSo, would yours say yes?"
+    }
+  ],
+  "caption": "On X, a parent can ask for control. The teen has to accept.\n\nX, the app that used to be Twitter, rolled out parental controls for users aged 13 to 17 this week, nearly 20 years after Twitter launched in 2006. X describes the setup plainly: \"Linking starts with the parent or guardian and finishes with the teen. Both users have to agree.\"\n\nOnce an account is linked, a parent can see how much time the teen spends on X each week and set a daily limit. They can approve new followers, limit recommendations to accounts the teen already follows, filter words and choose who can send direct messages. They can see which accounts the teen chats with one on one, but not the messages, the search history or the account itself. One parent can manage up to five teens.\n\nTeen accounts also now start in protected mode, with sensitive media restricted and targeted ads blocked.\n\nX was late. A 2024 TechCrunch guide found it was the only big platform on its list with no parental controls at all. In its announcement X also says the app is not designed for or promoted to children.\n\n\"Parents want practical tools, and teens deserve room to grow,\" wrote X safety head Michael O'Herlihy.\n\nSource: Engadget, Gizmodo, TechCrunch",
+  "hashtags": [
+    "#parenting",
+    "#socialmedia",
+    "#teens",
+    "#apps",
+    "#technews"
+  ]
+}

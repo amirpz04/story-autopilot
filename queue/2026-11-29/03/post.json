@@ -1,0 +1,91 @@
+{
+  "id": "2026-11-29-03",
+  "date": "2026-11-29",
+  "slot": null,
+  "reel_slot": 1,
+  "title": "USC study: two lesser-studied PFAS (PFHpA, PFNA) linked to 2-2.5x odds of liver cancer in the Multiethnic Cohort",
+  "category": "health",
+  "tags": {
+    "headline": "you-hook",
+    "end": "caveat plus tip",
+    "lane": "news"
+  },
+  "scores": {
+    "hook": 8,
+    "surprise": 7,
+    "emotion": 7,
+    "shareability": 8,
+    "talkability": 7,
+    "no_context": 8,
+    "freshness": 7
+  },
+  "sources": [
+    {
+      "name": "Keck School of Medicine of USC (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1152553"
+    },
+    {
+      "name": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm"
+    },
+    {
+      "name": "News-Medical",
+      "url": "https://www.news-medical.net/news/20261119/Two-less-studied-forever-chemicals-linked-to-liver-cancer-risk.aspx"
+    }
+  ],
+  "verification": "USC release (EurekAlert, Nov 18, 2026; paper in Environmental Health Perspectives, Nov 6, 2026): Jesse Goodrich, Vaia Lida Chatzi, V. Wendy Setiawan; nested case-control in the Multiethnic Cohort (215,000+ people in California and Hawaii since the 1990s): 223 people who later developed hepatocellular carcinoma vs 223 matched controls, blood drawn on average 7.8 years before diagnosis; 12 PFAS measured; PFHpA and PFNA significant; highest vs lowest quarter of exposure about 2 to 2.5 times the odds; PFHpA introduced as a replacement for phased-out PFOA/PFOS; PFHpA link much stronger with high genetic risk for fatty liver disease, none significant with low; matches an NCI study two months earlier; sources: nonstick cookware, food packaging, stain-resistant fabrics, firefighting foam; drinking water in about half of US water systems; estimated 99% of people have PFAS in blood (release's estimate, slide says 'nearly everyone'); Goodrich quote on water filters. ScienceDaily (Nov 28) and News-Medical (Nov 19) carry the same facts; ScienceDaily notes association not causation. Claim check: 'linked to', not 'causes'; odds not risk; 'replacement' per release.",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "HEALTH",
+      "headline": "Nearly everyone carries these chemicals. Two are now linked to liver cancer.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Tube_with_blood_sample.jpg/1920px-Tube_with_blood_sample.jpg",
+        "credit": "Illustrative photo: a blood sample. Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "USC researchers tested blood from 223 Californians and Hawaiians who later got liver cancer, and 223 who didn't.\nThe blood was drawn 7.8 years before diagnosis, on average.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Checking_Blood_Sample_%289955279835%29.jpg/3840px-Checking_Blood_Sample_%289955279835%29.jpg",
+        "credit": "Illustrative photo: Checking blood sample / Wikimedia Commons, CC BY 2.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "full",
+      "text": "They measured 12 PFAS, the \"forever chemicals\" used in nonstick pans, food packaging and stain-resistant fabrics.\nTwo stood out: PFHpA and PFNA.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Diamond_surface_nonstick_frying_pan.jpg/1920px-Diamond_surface_nonstick_frying_pan.jpg",
+        "credit": "Illustrative photo: a nonstick frying pan. Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "text": "People with the most had about 2 to 2.5 times the odds of liver cancer of people with the least.\nThe twist: PFHpA was brought in to replace older PFAS that were phased out."
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "PFAS are also in firefighting foam.\nThey have turned up in the drinking water of about half of US water systems.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/US_Navy_040422-N-0715P-027_Aviation_Boatswains_Mate_Orland_Baezo_runs_through_a_haze_of_Aqueous_Film_Forming_Foam_%28AFFF%29.jpg/1920px-US_Navy_040422-N-0715P-027_Aviation_Boatswains_Mate_Orland_Baezo_runs_through_a_haze_of_Aqueous_Film_Forming_Foam_%28AFFF%29.jpg",
+        "credit": "Photo: a sailor runs through firefighting foam during a 2004 US Navy test. US Navy / Wikimedia Commons, public domain"
+      }
+    },
+    {
+      "type": "end",
+      "text": "It's a link, not proof.\nThe link was strongest in people whose genes make fatty liver more likely.\nThe lead researcher's tip: \"there are certain types of water filters you can put in that can reduce exposure.\""
+    }
+  ],
+  "caption": "The chemicals with the strongest link to liver cancer weren't the famous ones. One was a replacement for them.\n\nResearchers at the Keck School of Medicine of USC looked at blood samples from the Multiethnic Cohort, a study that has followed more than 215,000 people in California and Hawaii since the 1990s. They compared 223 people who later developed the most common type of liver cancer with 223 similar people who did not. The blood had been drawn about 7.8 years before diagnosis.\n\nOf 12 PFAS measured, two stood out: PFHpA and PFNA. People in the top quarter of exposure had about 2 to 2.5 times the odds of liver cancer of those in the bottom quarter. PFHpA came into use to replace PFOA and PFOS, older forever chemicals that were phased out. A National Cancer Institute study found the same PFHpA signal two months earlier.\n\nGenes mattered. The PFHpA link was much stronger in people with a high genetic risk of fatty liver disease, and not significant in people with a low one.\n\nThis kind of study shows a link, not proof of cause, and it was small. The results appeared on November 6 in Environmental Health Perspectives.\n\n\"We can miss important associations with liver health if we study only the chemicals we already know best,\" said senior author Vaia Lida Chatzi.\n\nSource: USC (EurekAlert), ScienceDaily, News-Medical",
+  "hashtags": [
+    "#health",
+    "#pfas",
+    "#foreverchemicals",
+    "#livercancer",
+    "#science"
+  ]
+}
