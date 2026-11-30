@@ -1,1 +1,1 @@
-{"fails": 0, "reason": "", "until": null}
+{"fails": 1, "reason": "Instagram API error 400 on 17841415004854249/media: {\"error\":{\"message\":\"(#10) Requires instagram_content_publish permission to manage the object\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8o4c", "until": "2026-11-30T21:04:39.620951+00:00"}
