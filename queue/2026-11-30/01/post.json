@@ -1,0 +1,94 @@
+{
+  "id": "2026-11-30-01",
+  "date": "2026-11-30",
+  "slot": null,
+  "reel_slot": 3,
+  "title": "Levent Alpöge and Claude post a 17-million-line Lean proof of the Riemann hypothesis; Waterloo and MIT checks pass",
+  "category": "science",
+  "tags": {
+    "headline": "scale",
+    "end": "quote + catch",
+    "lane": "news"
+  },
+  "scores": {
+    "hook": 9,
+    "surprise": 9,
+    "emotion": 8,
+    "shareability": 9,
+    "talkability": 9,
+    "no_context": 7,
+    "freshness": 6
+  },
+  "sources": [
+    {
+      "name": "University of Waterloo (Michael Rubinstein's proof status page)",
+      "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/"
+    },
+    {
+      "name": "Science News",
+      "url": "https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai"
+    },
+    {
+      "name": "Phys.org / AFP",
+      "url": "https://phys.org/news/2026-11-anthropic-claude-math-greatest-riddle.html"
+    }
+  ],
+  "verification": "Phys.org/AFP (Nov 20, 2026): Levent Alpoge (Anthropic) wrote 'I believe I have, working with Claude, discovered a proof of the Riemann hypothesis' in a four-page note; released as Lean code; says he has not yet mastered all the mathematics involved; Riemann proposed it in 1859; one of seven Millennium Prize Problems (Clay, 2000), $1 million each; rules need peer-reviewed publication plus two years of scrutiny; Brian Conrey quote 'really the biggest thing I think that's ever happened in mathematics'; Stanford's Ravi Vakil said a postdoc submitted a separate proof hours later. Waterloo status page (Michael Rubinstein): original Lean proof 175,187 files, about 17 million lines; Nov 21 Rubinstein's checks finished with no errors; Andrew Sutherland (MIT) verified it; Nov 25 Luke Sernau and colleagues released a shorter Lean proof, about 76,000 lines (compact edition); no complete human-readable proof yet. Science News (Nov 23): Lean FRO and Mathlib Initiative joint statement of 'full confidence' the proof is correct; Alpoge worked with Claude for six weeks; zeta zeros tied to primes. Claim check: 'proved' is attributed to Alpoge's claim plus named checks; 'no errors' is Rubinstein's report; prize not yet awarded per Clay rules; 167 years = 1859 to 2026. Disclosure: this run is itself done by a Claude model; story kept neutral with outside checks only.",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "MATH",
+      "headline": "A 167-year-old math riddle got a 17-million-line answer.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Portrait_of_Bernhard_Riemann_%281826-1866%29%2C_Mathematician_%282551069295%29.jpg/1920px-Portrait_of_Bernhard_Riemann_%281826-1866%29%2C_Mathematician_%282551069295%29.jpg",
+        "credit": "Photo: Bernhard Riemann, who posed the riddle in 1859. Smithsonian Institution / Wikimedia Commons, no known restrictions"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "The riddle is the Riemann hypothesis, from 1859. It is about where prime numbers fall.\nIt is one of seven math problems with a $1 million prize on each.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Zeta_function_graph.png/1920px-Zeta_function_graph.png",
+        "credit": "Image: graph of the Riemann zeta function. Infovarius / Wikimedia Commons, public domain"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "full",
+      "text": "On November 20, Anthropic mathematician Levent Alpöge said he and the AI Claude had found a proof.\nHe posted it as Lean code, which a computer can check line by line.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Riemann0xf4240.png/3840px-Riemann0xf4240.png",
+        "credit": "Image: a computer plot of the Riemann zeta function. --MULLIGANACEOUS-- / Wikimedia Commons, CC BY-SA 4.0",
+        "focus": [
+          0.26,
+          0.5
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "text": "The proof runs about 17 million lines in 175,187 files.\nAlpöge admitted he hasn't mastered all the math in it himself."
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "Mathematicians checked it anyway. Runs at the University of Waterloo and MIT found no errors.\nFive days later, another team shrank it to about 76,000 lines.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/MC_Outside_View_02.jpg/1920px-MC_Outside_View_02.jpg",
+        "credit": "Photo: the Mathematics & Computer Building, University of Waterloo, Canada. Sampsonchen / Wikimedia Commons, CC BY-SA 3.0"
+      }
+    },
+    {
+      "type": "end",
+      "text": "Expert Brian Conrey: \"really the biggest thing I think that's ever happened in mathematics.\"\nThe $1 million isn't paid yet. The rules require a journal paper and two years of scrutiny."
+    }
+  ],
+  "caption": "No human has yet written this proof out in full. Computers say it holds.\n\nIn 1859 the German mathematician Bernhard Riemann guessed a rule about a function that controls how prime numbers are spread out. Nobody could prove it. In 2000 the Clay Mathematics Institute made it one of seven Millennium Prize Problems, with $1 million for each.\n\nOn November 20, 2026, Levent Alpöge, a mathematician at Anthropic, wrote: \"I believe I have, working with Claude, discovered a proof of the Riemann hypothesis.\" He released it as code for Lean, a program that checks every logical step. It is about 17 million lines long.\n\nOutside checks followed fast. Michael Rubinstein at the University of Waterloo reported no errors, and Andrew Sutherland at MIT verified it too. On November 25, a team led by Luke Sernau released a version of about 76,000 lines.\n\nThe strange part: a full written explanation for humans does not exist yet, and Alpöge says he has not mastered all of the math himself. Hours after his post, Stanford's Ravi Vakil said a postdoc had submitted a separate proof.\n\nThe prize needs a published paper and two years of scrutiny, so the money waits.\n\nSource: University of Waterloo, Science News, AFP",
+  "hashtags": [
+    "#math",
+    "#primenumbers",
+    "#ai",
+    "#science"
+  ]
+}

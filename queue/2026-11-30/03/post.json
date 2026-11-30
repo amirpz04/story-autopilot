@@ -1,0 +1,123 @@
+{
+  "id": "2026-11-30-03",
+  "date": "2026-11-30",
+  "slot": null,
+  "reel_slot": 1,
+  "title": "ESA's Euclid finds J1504+6252 (Dun Aonghasa), the most distant quasar yet at redshift 8.13 with a 360-million-sun black hole",
+  "category": "space",
+  "tags": {
+    "headline": "two numbers",
+    "end": "puzzle",
+    "lane": "news"
+  },
+  "scores": {
+    "hook": 8,
+    "surprise": 8,
+    "emotion": 8,
+    "shareability": 7,
+    "talkability": 7,
+    "no_context": 7,
+    "freshness": 7
+  },
+  "sources": [
+    {
+      "name": "European Space Agency",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years"
+    },
+    {
+      "name": "University of Hamburg",
+      "url": "https://www.qu.uni-hamburg.de/activities/news/2026/11-24-quasar-jt-schindler.html"
+    }
+  ],
+  "verification": "ESA release Nov 24, 2026 and University of Hamburg Nov 24: Euclid found the most distant quasar to date, J1504+6252, nicknamed Dun Aonghasa, the red dot in the center of ESA's image; seen 630 million years after the Big Bang; redshift 8.13, first quasar beyond redshift 8; about 13.1 billion years ago, 5% of the universe's current age; found in about 18 months of Euclid data among millions of objects; confirmed by Keck, Large Binocular Telescope, Hubble and Webb; Webb measured about 360 million Suns; it feeds relatively slowly so must have grown in extremely rapid episodes early, putting pressure on models; beats Euclid's previous record by about 40 million years; Euclid launched 2023; nickname after the prehistoric cliff-top fort on Inis Mor, Ireland (ESA footnote). Paper: Wolf et al., Astronomy & Astrophysics, Nov 24, 2026. Quasar definition from ESA. Claim check: 'most distant' is ESA's wording; cover artist impression is of a different quasar and labelled illustrative.",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "SPACE",
+      "headline": "360 million suns, just 630 million years after the Big Bang.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Artist%E2%80%99s_impression_of_the_record-breaking_quasar_J0529-4351_%28eso2402a%29.jpg/3840px-Artist%E2%80%99s_impression_of_the_record-breaking_quasar_J0529-4351_%28eso2402a%29.jpg",
+        "credit": "Illustrative image: artist's impression of a different quasar. ESO/M. Kornmesser / Wikimedia Commons, CC BY 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "That red dot is the most distant quasar ever found.\nIts light left about 13.1 billion years ago, when the universe was 5% of its current age.",
+      "image": {
+        "url": "https://media.esa.int/global/public/common/image/2026/11/402420/image-thumb__402420__fit_large/j1504-6252-euclid-press-master-16bit-jpg@2x.bfc2f054.webp",
+        "credit": "Image: quasar J1504+6252 seen by Euclid. ESA/Euclid/Euclid Consortium/NASA, Wolf et al. 2026, CC BY-SA 3.0 IGO",
+        "marks": [
+          {
+            "type": "circle",
+            "at": [
+              0.5,
+              0.5
+            ],
+            "r": 0.045,
+            "label": "The quasar",
+            "side": "r"
+          }
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "text": "A quasar is a galaxy's core blazing as gas falls into a giant black hole.\nIt can outshine the rest of its galaxy."
+    },
+    {
+      "type": "text",
+      "layout": "full",
+      "text": "Europe's Euclid space telescope, launched in 2023, picked it out of millions of objects in about 18 months of data.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Euclid_spacecraft_ESA24912474.jpg/1920px-Euclid_spacecraft_ESA24912474.jpg",
+        "credit": "Image: the Euclid space telescope. ESA / Wikimedia Commons, CC BY-SA 3.0 IGO"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "Keck in Hawaii, the Large Binocular Telescope, Hubble and finally Webb confirmed it.\nWebb weighed its black hole: about 360 million suns.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/James_Webb_Space_Telescope_Mirror37.jpg/3840px-James_Webb_Space_Telescope_Mirror37.jpg",
+        "credit": "Photo: mirror segments of the James Webb Space Telescope during testing. NASA/MSFC/David Higginbotham/Emmett Given / Wikimedia Commons, public domain"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "Its nickname is Dún Aonghasa, after a prehistoric cliff-top fort on Ireland's Atlantic edge.\nLike the fort, it sits at the edge of what we can see.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Inishmore-Dun_Aengus.jpg/1920px-Inishmore-Dun_Aengus.jpg",
+        "credit": "Photo: Dún Aonghasa fort on the cliffs of Inis Mór, Ireland. Scythian / Wikimedia Commons, CC BY-SA 3.0",
+        "marks": [
+          {
+            "type": "circle",
+            "at": [
+              0.43,
+              0.39
+            ],
+            "r": 0.1,
+            "label": "Dún Aonghasa",
+            "side": "r"
+          }
+        ],
+        "focus": [
+          0.43,
+          0.42
+        ]
+      }
+    },
+    {
+      "type": "end",
+      "text": "The puzzle: this black hole eats slowly.\nSo it must have bulked up in extreme growth spurts very early, and current models struggle with that."
+    }
+  ],
+  "caption": "The surprise is not that it's far. It's that it's so big, so early, while eating so little.\n\nOn November 24, the European Space Agency announced that its Euclid space telescope had found the most distant quasar yet: J1504+6252. We see it as it was 630 million years after the Big Bang, about 13.1 billion years ago, when the universe was 5% of its current age. It is the first quasar found beyond a \"redshift\" of 8, the stretching of light that astronomers use to measure distance.\n\nA quasar is the core of a galaxy lit up by gas falling into a supermassive black hole. Euclid spotted this one among millions of objects in about 18 months of data. Keck Observatory in Hawaii, the Large Binocular Telescope in Arizona, Hubble and then Webb confirmed it, and Webb measured the black hole at about 360 million times the mass of our Sun.\n\nThat's the problem. Most distant quasars feed fast. This one feeds slowly, so it must have grown in extreme spurts very early, which strains models of how the first black holes formed.\n\nIt beats Euclid's own record, set earlier this year, by about 40 million years.\n\nSource: European Space Agency, University of Hamburg, Astronomy & Astrophysics",
+  "hashtags": [
+    "#space",
+    "#astronomy",
+    "#blackhole",
+    "#euclid"
+  ]
+}
