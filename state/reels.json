@@ -1290,8 +1290,9 @@
     "url": "https://cdn.jsdelivr.net/gh/amirpz04/story-autopilot@3679a3f8a453fe771b59d2b8b0d24da4c0f14111/20261130-095421-2026-11-30-01.mp4"
   },
   "2026-11-30-02": {
-    "attempts": 0,
+    "attempts": 1,
     "credit": "Passage Of Time by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+    "error": "Instagram API error 400 on 17841415004854249/media: {\"error\":{\"message\":\"(#10) Requires instagram_content_publish permission to manage the object\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGisv",
     "file": "20261130-095532-2026-11-30-02.mp4",
     "made_at": "2026-11-30T09:57:23.985274+00:00",
     "music": "passage-of-time.m4a",
