@@ -1,0 +1,103 @@
+{
+  "id": "2026-12-01-01",
+  "date": "2026-12-01",
+  "slot": null,
+  "reel_slot": 3,
+  "title": "GPT-6.2 Astra names the Vicomte de Chabot as the artist of an anonymous 1808 Yale sketchbook in 22 minutes",
+  "category": "ai",
+  "tags": {
+    "headline": "question",
+    "end": "quote",
+    "lane": "news"
+  },
+  "scores": {
+    "hook": 9,
+    "surprise": 9,
+    "emotion": 8,
+    "shareability": 9,
+    "talkability": 8,
+    "no_context": 8,
+    "freshness": 8
+  },
+  "sources": [
+    {
+      "name": "Generative History (Mark Humphries)",
+      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+    },
+    {
+      "name": "Yale University Library",
+      "url": "https://collections.library.yale.edu/catalog/32369099"
+    }
+  ],
+  "verification": "Humphries' own post (Nov 24, 2026): Beinecke sketchbook WA MSS S-4271, bought by Yale in 2020 from a bookseller; 84 pages, 34 with drawings; trip Montreal to Fort William and back beginning March 1808; he found it in 2022 and spent 'many hours over the years' without naming the artist; GPT-6.2 Astra took 22 min 1 s; it proposed Louis-Guy-Charles-Guillaume de Rohan-Chabot, vicomte de Chabot (1780-1875), French noble exiled by the Revolution, British Army officer in Canada in 1808; the model traced his 'Journal to the Upper Country' via a footnote in Juliette Reboul's 2014 Leeds PhD thesis; journal on microfilm at Cleveland State University; June 18, 1808 entry: landing at St. Joseph's he 'took a sketch' of the fort, matching fol. 17r 'Fort at St. Joseph's'; the model ruled out the two candidates Humphries suggested; Fable 5.2 reached the same name in about 35 minutes but did not find the journal. TechCrunch (Nov 30): quote 'This looks an awful lot like where math was 11 months ago.' The Decoder confirms 22 minutes, inputs and the Fable comparison. Inscription 'Begun at Quebec, the 9th March 1808' and the Kaministiquia River (Fort William) page checked on Yale's scans. Claim check: attribution is 'likely' (diary unsigned) so slides say the diary entry matches, not that it is signed; time 22 minutes per Humphries; 'years' worded as 'many hours over several years'.",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "AI",
+      "headline": "Who drew this in 1808? An AI needed 22 minutes.",
+      "image": {
+        "url": "https://collections.library.yale.edu/iiif/2/32369146/full/2400,/0/default.jpg",
+        "credit": "Image: Beinecke Rare Book and Manuscript Library, Yale University (WA MSS S-4271), public domain",
+        "focus": [
+          0.45,
+          0.35
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "Yale bought this unsigned sketchbook in 2020.\nIt follows a trip from Montreal to Lake Superior and back, in 34 pages of drawings.\nNo name anywhere.",
+      "image": {
+        "url": "https://collections.library.yale.edu/iiif/2/32369100/full/2400,/0/default.jpg",
+        "credit": "Image: Beinecke Rare Book and Manuscript Library, Yale University (WA MSS S-4271), public domain"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "full",
+      "text": "Canadian historian Mark Humphries spent many hours over several years trying to name the artist.\nThis fall he gave the scans to OpenAI's new GPT-6.2 Astra, plus his two best guesses.",
+      "image": {
+        "url": "https://collections.library.yale.edu/iiif/2/32369124/full/2400,/0/default.jpg",
+        "credit": "Image: Beinecke Rare Book and Manuscript Library, Yale University (WA MSS S-4271), public domain",
+        "focus": [
+          0.6,
+          0.5
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "text": "In 22 minutes it ruled out both of his guesses.\nIts answer: the Vicomte de Chabot, a French noble who fled the Revolution and served as a British officer in Canada in 1808."
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "It found his travel diary through one footnote in a 2014 PhD thesis.\nJune 18, 1808: he landed at St. Joseph's and \"took a sketch\" of the fort.\nThis one.",
+      "image": {
+        "url": "https://collections.library.yale.edu/iiif/2/32369136/full/2400,/0/default.jpg",
+        "credit": "Image: Beinecke Rare Book and Manuscript Library, Yale University (WA MSS S-4271), public domain"
+      }
+    },
+    {
+      "type": "end",
+      "text": "Another AI, Claude Fable 5.2, named the same man in about 35 minutes, but never found the diary.\nHumphries: \"This looks an awful lot like where math was 11 months ago.\""
+    }
+  ],
+  "caption": "The clue that solved it sat in a footnote that no Canadian historian would ever have read.\n\nIn 2022, historian Mark Humphries of Wilfrid Laurier University in Ontario found an odd item in Yale's catalog: an unsigned sketchbook from 1808. Its 34 drawn pages follow a trip from Montreal to Fort William on Lake Superior and back. Only three drawings are dated. He spent many hours trying to name the artist and got nowhere.\n\nThis fall he gave OpenAI's GPT-6.2 Astra the scans, one of his papers and his two suspects. In 22 minutes it showed both suspects were elsewhere on the key dates and proposed the Vicomte de Chabot, a French aristocrat exiled by the Revolution who spent most of 1808 in Canada as a British Army officer.\n\nThe lead came from a 2014 PhD thesis about French refugees, which mentioned Chabot's diary. Humphries got it on microfilm from Cleveland State University. The handwriting and the route match, and on June 18, 1808 Chabot wrote that he \"took a sketch\" of Fort St. Joseph.\n\nThe diary is unsigned, and historians say interpreting the past is still human work. But Humphries admits the speed \"frightens me, quite frankly.\"\n\nSource: Generative History (Mark Humphries), TechCrunch, Yale University Library",
+  "hashtags": [
+    "#history",
+    "#artificialintelligence",
+    "#chatgpt",
+    "#yale",
+    "#mystery"
+  ]
+}

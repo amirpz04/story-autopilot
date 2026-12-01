@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-01-02",
+  "date": "2026-12-01",
+  "slot": null,
+  "reel_slot": 5,
+  "title": "UT Dallas stores 272 characters of the Beatles' 'Let It Be' in the genomes of living human kidney cells, readable only with a key",
+  "category": "inventions",
+  "tags": {
+    "headline": "odd fact",
+    "end": "quote",
+    "lane": "news"
+  },
+  "scores": {
+    "hook": 9,
+    "surprise": 8,
+    "emotion": 7,
+    "shareability": 8,
+    "talkability": 7,
+    "no_context": 8,
+    "freshness": 7
+  },
+  "sources": [
+    {
+      "name": "UT Dallas News",
+      "url": "https://news.utdallas.edu/science-technology/data-storage-in-living-cells-2026/"
+    },
+    {
+      "name": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-78917-8"
+    },
+    {
+      "name": "New Atlas",
+      "url": "https://newatlas.com/technology/lyrics-encoded-dna-cells/"
+    }
+  ],
+  "verification": "UT Dallas news release Nov 24, 2026 (paper in Nature Communications, online Oct 21, 2026; Kang, Zhou, Makris, Mohammed, Bleris; NIH and NSF funding): 272 characters of lyrics from 'Let It Be' compressed into DNA letters and written into the genomes of human kidney cells; a same-length masking sequence goes into a separate group of cells and the groups are pooled; an authorized reader sequences the mask cells, subtracts the mask and decodes; without the key more than 10^179 possible reconstructions; cells went through 10 rounds of growth over about a month and data read out correctly every time; engineered cells could hold hundreds of megabytes, multiple insertion sites could reach gigabytes; uses: cell lines for protein drugs, immune cell therapies and stem cell research carrying their own records; next step an editable archive; patent applied for; Bleris quote 'It's a storage medium that is alive. It copies and repairs itself.' New Atlas (Nov 28) confirms. Claim check: no 'first' claim; 'Let It Be' released 1970, so the 1964 Beatles photo is labelled as 1964; cell and DNA pictures labelled illustrative.",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "BIOTECH",
+      "headline": "\"Let It Be\" now lives inside human kidney cells.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/The_Beatles_arrive_at_JFK_Airport.jpg",
+        "credit": "Photo: the Beatles arrive in New York, 1964. United Press International / Wikimedia Commons, public domain"
+      }
+    },
+    {
+      "type": "text",
+      "text": "Engineers at the University of Texas at Dallas turned 272 characters of the Beatles' \"Let It Be\" into DNA letters.\nThen they wrote them into the genes of living human cells."
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "Cells copy their DNA every time they divide, so the lyrics were copied too.\nAfter 10 rounds of growth over about a month, they still read back correctly every time.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/HEK_293.jpg/3840px-HEK_293.jpg",
+        "credit": "Illustrative photo: human kidney (HEK 293) cells under a microscope. Iznewton / Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "text": "The lyrics are locked.\nA random \"mask\" of the same length sits in a second group of cells.\nWithout it, the message has more possible readings than a 1 followed by 179 zeros."
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "The real goal isn't music.\nLab-grown cells used to make drugs and cell therapies could carry their own records inside them, with room for hundreds of megabytes, the team estimates.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/DNA_%28NIH_BioArt_125_-_629365%29.png/1920px-DNA_%28NIH_BioArt_125_-_629365%29.png",
+        "credit": "Illustration: DNA. NIAID / NIH BioArt, public domain"
+      }
+    },
+    {
+      "type": "end",
+      "text": "\"It's a storage medium that is alive. It copies and repairs itself,\" says engineer Leonidas Bleris.\nNext goal: an archive you can edit."
+    }
+  ],
+  "caption": "Your phone forgets things when its battery dies. These cells keep the data by making copies of themselves.\n\nAt the University of Texas at Dallas, bioengineers compressed 272 characters of lyrics from the Beatles' \"Let It Be\" into the four letters of DNA and wrote them into the genomes of human kidney cells grown in the lab. The study appeared in Nature Communications.\n\nBecause cells copy their DNA every time they divide, the message was copied too. After 10 rounds of growth over about a month, the team read the lyrics back correctly every time.\n\nThere is also a lock. A random \"mask\" of the same length goes into a second group of cells. Only someone who reads the mask and subtracts it can recover the text. Without it, there are more than 10^179 possible readings.\n\nThe point is not storing songs. Cell lines used to make protein drugs, immune cell therapies and stem cells could carry their own history and edits inside them. The team estimates hundreds of megabytes per cell line and has applied for a patent. Next, they want to make the archive editable.\n\nSource: UT Dallas, Nature Communications",
+  "hashtags": [
+    "#dna",
+    "#biotech",
+    "#thebeatles",
+    "#science",
+    "#datastorage"
+  ]
+}

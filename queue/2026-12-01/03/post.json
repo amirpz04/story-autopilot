@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-01-03",
+  "date": "2026-12-01",
+  "slot": null,
+  "reel_slot": 1,
+  "title": "Rice University flash-heats petroleum coke with nickel into battery graphite in 0.2 seconds, handling four-minute charge rates",
+  "category": "materials",
+  "tags": {
+    "headline": "before after",
+    "end": "catch",
+    "lane": "news"
+  },
+  "scores": {
+    "hook": 8,
+    "surprise": 8,
+    "emotion": 7,
+    "shareability": 7,
+    "talkability": 7,
+    "no_context": 7,
+    "freshness": 7
+  },
+  "sources": [
+    {
+      "name": "Rice University News",
+      "url": "https://news.rice.edu/news/2026/new-graphite-paves-way-rapid-ev-charging"
+    },
+    {
+      "name": "Digital Trends",
+      "url": "https://www.digitaltrends.com/cars/charging-your-ev-in-under-five-minutes-might-not-be-a-pipe-dream-for-long-scientists-just-cleared-two-big-hurdles/"
+    }
+  ],
+  "verification": "Rice News, Nov 23, 2026 (paper in Advanced Materials; James Tour corresponding author, Haojie Zhu first author): petroleum coke, a low-cost carbon residue from oil refining, mixed with a small amount of a nickel compound; one short electrical pulse heats it to about 2,500 C for about 0.2 seconds; result tolerates a charging rate equivalent to a four-minute charge; keeps 80% of capacity after 1,000 full cycles; nickel slightly widens the spacing between graphite layers; benefit persisted after more than 99% of nickel was removed; Tour's analysis: more than 80% less energy use and greenhouse gas emissions than conventional graphite production; quotes 'Imagine charging your battery in four minutes' and 'temporary construction worker' (Zhu). Coverage (Digital Trends and others) stresses the four-minute figure is a rate in a lab cell, not a demonstrated car charge. 2,500 C = about 4,500 F. Claim check: worded as 'handled charging at a four-minute rate in lab tests'; Supercharger, graphite and petroleum coke photos labelled illustrative.",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "BATTERIES",
+      "headline": "Oil-refinery leftovers, zapped for 0.2 seconds, became fast-charging graphite.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Missoula_%28MT%2C_USA%29%2C_Tesla_Supercharger_--_2022_--_194228.jpg/3840px-Missoula_%28MT%2C_USA%29%2C_Tesla_Supercharger_--_2022_--_194228.jpg",
+        "credit": "Illustrative photo: EV chargers in Missoula, Montana. Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "The leftover is petroleum coke, a cheap black residue from oil refining.\nChemists at Rice University in Houston mix it with a small amount of nickel.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Petrolkoks_IMG_6166.jpg/1920px-Petrolkoks_IMG_6166.jpg",
+        "credit": "Photo: petroleum coke. romanm / Wikimedia Commons, CC BY-SA 2.5 SI"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "full",
+      "text": "One electric pulse heats the mix to about 4,500 degrees F (2,500 C) for two-tenths of a second.\nOut comes graphite, the material in the negative side of most lithium-ion batteries.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Graphite_found_near_Mautern.jpg/3840px-Graphite_found_near_Mautern.jpg",
+        "credit": "Illustrative photo: natural graphite from Mautern, Austria. Kritzolina / Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "text": "The nickel nudges graphite's layers slightly apart, so lithium slips in faster while charging.\nThe team then removed over 99% of the nickel. The speed stayed."
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "In lab tests it handled charging at the pace of a full charge in four minutes, and kept 80% of its capacity after 1,000 cycles.\n\"Imagine charging your battery in four minutes,\" says chemist James Tour.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/JamesTour.jpg/1920px-JamesTour.jpg",
+        "credit": "Photo: James Tour. Jeff Fitlow / Wikimedia Commons, CC BY-SA 4.0",
+        "focus": [
+          0.5,
+          0.3
+        ]
+      }
+    },
+    {
+      "type": "end",
+      "text": "The catch: this is one part of a battery, tested in a lab cell, not a car.\nThe bonus: Tour estimates it takes over 80% less energy and emissions than making graphite today."
+    }
+  ],
+  "caption": "Most electric-car batteries already use graphite. The new part is how fast this graphite is made, and how fast it lets lithium in.\n\nChemists at Rice University in Houston start with petroleum coke, a cheap carbon residue left over from oil refining, and add a small amount of a nickel compound. A single electrical pulse heats the mix to about 4,500 degrees F (2,500 C) for roughly two-tenths of a second, turning it into graphite.\n\nThe nickel works \"almost like a temporary construction worker,\" says first author Haojie Zhu. It widens the gaps between graphite's layers a little, giving lithium more room to move in during charging. Even after the team removed more than 99% of the nickel, the benefit stayed.\n\nIn lab tests the material handled a charging rate equal to a full charge in four minutes and kept 80% of its capacity after 1,000 cycles. Lead chemist James Tour also estimates the method uses over 80% less energy, with over 80% fewer emissions, than standard graphite production.\n\nBig caveat: a whole car battery also depends on its other parts, cooling and the charger. Four-minute road trips are not here yet.\n\nSource: Rice University, Advanced Materials",
+  "hashtags": [
+    "#batteries",
+    "#electricvehicles",
+    "#chemistry",
+    "#science",
+    "#innovation"
+  ]
+}
