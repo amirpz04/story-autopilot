@@ -1336,9 +1336,9 @@
     "url": "https://cdn.jsdelivr.net/gh/amirpz04/story-autopilot@83c22418dbc819e6c0688808b3a9653d840a5503/20261201-094028-2026-12-01-02.mp4"
   },
   "2026-12-01-03": {
-    "attempts": 1,
+    "attempts": 2,
     "credit": "Permafrost by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
-    "error": "Instagram API error 400 on 17841415004854249/media: {\"error\":{\"message\":\"(#10) Requires instagram_content_publish permission to manage the object\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AY4Xd",
+    "error": "Instagram API error 400 on 17841415004854249/media: {\"error\":{\"message\":\"(#10) Requires instagram_content_publish permission to manage the object\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AENRP",
     "file": "20261201-094217-2026-12-01-03.mp4",
     "made_at": "2026-12-01T09:45:05.269291+00:00",
     "music": "permafrost.m4a",

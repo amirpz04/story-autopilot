@@ -1,1 +1,1 @@
-{"fails": 7, "reason": "Instagram API error 400 on 17841415004854249/media: {\"error\":{\"message\":\"(#10) Requires instagram_content_publish permission to manage the object\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AY4Xd", "until": "2026-12-01T20:35:35.205149+00:00"}
+{"fails": 8, "reason": "Instagram API error 400 on 17841415004854249/media: {\"error\":{\"message\":\"(#10) Requires instagram_content_publish permission to manage the object\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AENRP", "until": "2026-12-02T00:36:24.544037+00:00"}
