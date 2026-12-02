@@ -1327,9 +1327,9 @@
     "url": "https://cdn.jsdelivr.net/gh/amirpz04/story-autopilot@f5d0ba18e494c53a21ae59f1376f95a1e34529b2/20261201-093744-2026-12-01-01.mp4"
   },
   "2026-12-01-02": {
-    "attempts": 1,
+    "attempts": 2,
     "credit": "Adrift Among Infinite Stars by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
-    "error": "Instagram API error 400 on 17841415004854249/media: {\"error\":{\"message\":\"(#10) Requires instagram_content_publish permission to manage the object\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A-HTE",
+    "error": "Instagram API error 400 on 17841415004854249/media: {\"error\":{\"message\":\"(#10) Requires instagram_content_publish permission to manage the object\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AwSD1",
     "file": "20261201-094028-2026-12-01-02.mp4",
     "made_at": "2026-12-01T09:42:17.398756+00:00",
     "music": "adrift-among-infinite-stars.m4a",
