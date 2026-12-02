@@ -1316,9 +1316,9 @@
     "url": "https://cdn.jsdelivr.net/gh/amirpz04/story-autopilot@83c22418dbc819e6c0688808b3a9653d840a5503/20261130-095723-2026-11-30-03.mp4"
   },
   "2026-12-01-01": {
-    "attempts": 1,
+    "attempts": 2,
     "credit": "In Search Of Solitude by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
-    "error": "Instagram API error 400 on 17841415004854249/media: {\"error\":{\"message\":\"(#10) Requires instagram_content_publish permission to manage the object\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A2z4T",
+    "error": "Instagram API error 400 on 17841415004854249/media: {\"error\":{\"message\":\"(#10) Requires instagram_content_publish permission to manage the object\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AiUy9",
     "file": "20261201-093744-2026-12-01-01.mp4",
     "made_at": "2026-12-01T09:40:28.161749+00:00",
     "music": "in-search-of-solitude.m4a",
