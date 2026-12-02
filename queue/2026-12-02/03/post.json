@@ -1,0 +1,87 @@
+{
+  "id": "2026-12-02-03",
+  "date": "2026-12-02",
+  "slot": null,
+  "reel_slot": 1,
+  "title": "UC Berkeley and Stanford make cement clinker in about 20 seconds with microwave carbon-fiber plasma, also from recycled concrete paste",
+  "category": "materials",
+  "tags": {
+    "headline": "two beats",
+    "end": "catch",
+    "lane": "news"
+  },
+  "scores": {
+    "hook": 8,
+    "surprise": 8,
+    "emotion": 7,
+    "shareability": 7,
+    "talkability": 7,
+    "no_context": 8,
+    "freshness": 8
+  },
+  "sources": [
+    {
+      "name": "Berkeley Engineering",
+      "url": "https://engineering.berkeley.edu/news/2026/11/researchers-develop-faster-more-sustainable-way-to-make-cement/"
+    },
+    {
+      "name": "Nature: Sustainable cement production via a liquid-phase pathway",
+      "url": "https://www.nature.com/articles/s41586-026-11313-w"
+    }
+  ],
+  "verification": "Berkeley Engineering release (Nov 30, 2026) and Nature paper (Zheng et al., published Nov 25, 2026, open access): UC Berkeley, Stanford and Berkeley Lab; microwave-driven plasma from short carbon fibers (about one-tenth a hair's thickness) up to 2,400 C (4,350 F), clinker in about 20 seconds vs kilns heating to about 1,450 C (2,640 F) over roughly an hour; works with hardened cement paste from recycled concrete; fibers sieved out for reuse; strength matched commercial cement; cement is 7.5% of global CO2; recycled paste plus renewable power roughly 90% lower CO2 (under 0.1 t per t clinker), about 40% of conventional on the average US grid; costs more at today's electricity prices; made only a few grams at a time, 100 kg reactor built. Kitchen analogy (metal sparks in a microwave) from Monteiro via the release and Ars Technica. Kiln, microwave and concrete photos are illustrative and labelled.",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "MATERIALS",
+      "headline": "Old concrete goes in a microwave. New cement comes out.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Broken_concrete_road.JPG",
+        "credit": "Illustrative photo: broken concrete. ジダネ / Wikimedia Commons, CC BY-SA 3.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "full",
+      "text": "It takes about 20 seconds.\nA regular cement kiln slowly heats its powder to about 2,640°F (1,450°C) for roughly an hour.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Union_Bridge_cement_kiln_MD1.jpg/3840px-Union_Bridge_cement_kiln_MD1.jpg",
+        "credit": "Photo: cement kiln in Union Bridge, Maryland. Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "The idea is a kitchen trick: metal in a microwave throws sparks.\nBerkeley and Stanford researchers mixed carbon fibers, a tenth as thick as a hair, into the powder.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Panasonic_MICROWAVE_OVEN_NN-GM333W.jpg/3840px-Panasonic_MICROWAVE_OVEN_NN-GM333W.jpg",
+        "credit": "Illustrative photo: a microwave oven. Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "text": "Sparks at the fiber tips merge into plasma up to 4,350°F (2,400°C), hotter than lava.\nThe powder melts in seconds. The fibers are sieved out and reused."
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "It even works on leftover cement paste from recycled concrete.\nIn tests, the new cement was as strong as the store-bought kind.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Crushed_Concrete_Granular_Fill.jpg",
+        "credit": "Illustrative photo: crushed recycled concrete. Chicagoland Concrete / Wikimedia Commons, CC BY-SA 3.0"
+      }
+    },
+    {
+      "type": "end",
+      "text": "Cement makes about 7.5% of the world's CO2. With recycled paste and clean power, this cuts that by roughly 90%.\nThe catch: so far it's a few grams at a time, and it costs more."
+    }
+  ],
+  "caption": "Cement is the glue of the modern world, and making it is one of the dirtiest jobs on the planet. A team in California just did it with a microwave.\n\nNormally, ground limestone and clay go into a giant kiln that slowly heats them to about 2,640 degrees F (1,450 C) for roughly an hour. Researchers at UC Berkeley, Stanford and Berkeley Lab took a different route, published in Nature on November 25.\n\nThey mix the powder with short carbon fibers, about a tenth as thick as a human hair, and put it in a microwave. Charge builds at the fiber tips, sparks merge into a plasma up to 4,350 F (2,400 C), and the powder melts in about 20 seconds. The fibers are sieved out for reuse.\n\nThe result has the same minerals as commercial clinker, and pastes made from it were just as strong. It also works with old cement paste from recycled concrete. With recycled paste and renewable power, the team estimates about 90% less CO2. On today's average US grid, it is still about 60% less.\n\nThe catch: so far only a few grams per batch, and it costs more at today's electricity prices. A reactor for batches of up to 220 pounds (100 kg) is built.\n\nThe world makes billions of tons a year, so even a fraction would count.\n\nSource: UC Berkeley, Nature",
+  "hashtags": [
+    "#cement",
+    "#materials",
+    "#climate",
+    "#engineering",
+    "#science"
+  ]
+}

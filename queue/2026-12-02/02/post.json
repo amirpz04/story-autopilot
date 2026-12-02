@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-02-02",
+  "date": "2026-12-02",
+  "slot": null,
+  "reel_slot": 5,
+  "title": "Best Buy brings 4K UHD movie discs back to most stores after dropping physical movies in 2024",
+  "category": "tech",
+  "tags": {
+    "headline": "reversal",
+    "end": "question",
+    "lane": "news"
+  },
+  "scores": {
+    "hook": 8,
+    "surprise": 7,
+    "emotion": 7,
+    "shareability": 8,
+    "talkability": 9,
+    "no_context": 9,
+    "freshness": 7
+  },
+  "sources": [
+    {
+      "name": "Media Play News",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores"
+    },
+    {
+      "name": "ABC10",
+      "url": "https://www.abc10.com/article/news/nation-world/best-buy-4k-uhd-discs-back-on-shelves/507-fbf273da-62f8-4456-8021-e6ca207fd482"
+    }
+  ],
+  "verification": "The Verge (Dec 1, 2026): Best Buy dropped physical movies from stores in 2024 (announced 2023, quote 'the way we watch movies and TV shows is much different today than it was decades ago' to Variety); CEO Jason Bonfig said on the November 24 earnings call 4K UHD new releases are back in 'most stores', citing marketplace insights and 'growing collector interest in physical media'; immersive music shops opened in 14 stores in November. ABC10/TEGNA (Nov 30): same CEO quote, The Odyssey 4K collector's editions in stores around Nov 17 per Media Play News, Best Buy line \"'The Odyssey' inspired a homecoming of our own\" and \"we're still feeling nostalgic, so stay tuned\"; focus on 4K new releases and collector editions; unclear which stores. Media Play News page returned an error to the fetcher; its headline and claims confirmed via ABC10 and The Verge. The Odyssey is Christopher Nolan's 2026 film. Disc shelf photo is a different store, labelled illustrative. No 4K spending numbers used (not confirmed).",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "COMEBACK",
+      "headline": "Best Buy quit selling movie discs. Now they're back.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Best_Buy_Store_%2813919887146%29.jpg",
+        "credit": "Photo: a Best Buy store. Mike Mozart / Wikimedia Commons, CC BY 2.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "full",
+      "text": "4K Ultra HD movies are back in \"most\" Best Buy stores.\nCEO Jason Bonfig said so on a November 24 earnings call.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/PS5_Ultra_HD_Blu-ray_Disc.png",
+        "credit": "Photo: an Ultra HD Blu-ray disc. Wikimedia Commons, CC0"
+      }
+    },
+    {
+      "type": "text",
+      "text": "In 2023, Best Buy said it would stop selling DVDs and Blu-rays: \"the way we watch movies and TV shows is much different today.\"\nThe discs left its stores in 2024."
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "The comeback started with Christopher Nolan's \"The Odyssey.\"\nIts collector's editions hit shelves around November 17. Best Buy's line: it \"inspired a homecoming of our own.\"",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Christopher_Nolan_at_WonderCon_2010_3.JPG",
+        "credit": "Photo: Christopher Nolan at WonderCon 2010. Wikimedia Commons, CC BY-SA 3.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "Why? Its own online marketplace showed \"growing collector interest in physical media.\"\nIn November it also opened music shops in 14 stores.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Blu-ray_and_horror_movie_sections_inside_Pre_Played_Media_in_Buckhannon%2C_West_Virginia%2C_US%2C_on_4_August_2023_%2801%29.jpg/3840px-Blu-ray_and_horror_movie_sections_inside_Pre_Played_Media_in_Buckhannon%2C_West_Virginia%2C_US%2C_on_4_August_2023_%2801%29.jpg",
+        "credit": "Illustrative photo: Blu-ray shelves at a West Virginia media store. Wikimedia Commons, CC0"
+      }
+    },
+    {
+      "type": "end",
+      "text": "Not everything returns: the focus is 4K new releases and collector's editions.\nBest Buy's teaser: \"we're still feeling nostalgic, so stay tuned.\"\nDo you still keep a shelf of discs?"
+    }
+  ],
+  "caption": "Streaming was supposed to finish off the movie disc. America's biggest electronics chain just changed its mind.\n\nIn 2023, Best Buy announced it would stop selling DVDs and Blu-rays, telling Variety that \"the way we watch movies and TV shows is much different today than it was decades ago.\" The discs were gone from its stores in 2024, freeing shelf space for new gadgets.\n\nNow they are coming back. Around November 17, stores began carrying 4K Ultra HD collector's editions of Christopher Nolan's \"The Odyssey.\" On a November 24 earnings call, CEO Jason Bonfig said Best Buy is bringing 4K UHD new-release movies back to \"most of our stores.\"\n\nThe reason came from its own data. Sales by outside sellers on Best Buy's online marketplace showed \"growing collector interest in physical media,\" Bonfig said. In November the chain also opened music shops in 14 stores.\n\nIt is not a full return. The focus is 4K new releases and collector's editions, and Best Buy has not said exactly which stores carry them. The company's own hint: \"we're still feeling nostalgic, so stay tuned.\"\n\nSometimes the old format wins a rematch.\n\nSource: Media Play News, The Verge, ABC10",
+  "hashtags": [
+    "#bestbuy",
+    "#bluray",
+    "#physicalmedia",
+    "#movies",
+    "#4k"
+  ]
+}

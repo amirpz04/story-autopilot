@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-02-01",
+  "date": "2026-12-02",
+  "slot": null,
+  "reel_slot": 3,
+  "title": "Valve cancels February 2027 Steam Next Fest after Steam releases jump to 3,765 games in October 2026",
+  "category": "ai",
+  "tags": {
+    "headline": "consequence",
+    "end": "question",
+    "lane": "news"
+  },
+  "scores": {
+    "hook": 8,
+    "surprise": 8,
+    "emotion": 7,
+    "shareability": 8,
+    "talkability": 9,
+    "no_context": 8,
+    "freshness": 8
+  },
+  "sources": [
+    {
+      "name": "Steamworks Development (Valve): An update on February 2027 Next Fest",
+      "url": "https://store.steampowered.com/news/group/4145017/view/696530069632320391"
+    },
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+    },
+    {
+      "name": "Make Tech Easier",
+      "url": "https://maketecheasier.com/valve-cancels-february-next-fest/"
+    }
+  ],
+  "verification": "Valve's Steamworks post of November 30, 2026 (title confirmed on Steam; wording quoted via Ars Technica and Make Tech Easier): February 22 - March 1, 2027 fest canceled, 'recent substantial increase in games' shipping, review normally 3-5 business days, 'We're sorry to be making this call', no replacement fest, registered games deregistered and eligible for June only if unreleased, Dec 8 developer Q&A postponed. SteamDB counts (about 2,000 releases in October 2025, 3,765 in October 2026) and October 2026 fest 7,240 demos (+65% vs June) from Ars and Make Tech Easier, which agree. June 14-21, 2027 dates from Valve's published 2027 calendar (Steamworks upcoming events). Valve does not mention AI: post says so and attributes the AI link to press (Ars Technica). Reddit-derived AI percentage deliberately left out (single unverified count).",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "GAMING",
+      "headline": "Steam got so many new games it canceled a festival.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Minetest_on_Steam_Deck_device_-_FOSDEM_2024.jpg",
+        "credit": "Photo: Valve's Steam Deck. Wikimedia Commons (FOSDEM 2024), CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "full",
+      "text": "About 2,000 new games came out on Steam in October 2025.\nIn October 2026: 3,765, by SteamDB's count.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Valve_Lobby_2016.jpg/3840px-Valve_Lobby_2016.jpg",
+        "credit": "Photo: Valve's lobby, 2016. Wikimedia Commons, CC BY 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "text": "So Valve called off February's Steam Next Fest, a week when players try free demos of upcoming games.\nIts reason: a \"substantial increase\" in games shipping on Steam."
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "October's fest had 7,240 free demos, 65% more than June's.\nValve's checks on new games should take 3 to 5 business days. Some developers say they now take weeks.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Source_Studio_GDC_2010.jpg",
+        "credit": "Illustrative photo: indie developers showing a game demo at GDC 2010. Wikimedia Commons, CC BY-SA 3.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "Valve's note never mentions AI.\nBut outlets like Ars Technica point to a flood of games made quickly with AI tools.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Xbox-360-Wireless-Controller-White.jpg",
+        "credit": "Illustrative photo: a game controller. Wikimedia Commons, public domain"
+      }
+    },
+    {
+      "type": "end",
+      "text": "Games signed up for February can try June 14-21 instead, if still unreleased.\nValve: \"We're sorry to be making this call.\"\nToo many games, or too few people checking them?"
+    }
+  ],
+  "caption": "Steam's review line got so long that Valve canceled one of its biggest events for small game makers.\n\nOn November 30, Valve announced there will be no Steam Next Fest in February 2027. The fest, planned for February 22 to March 1, is a week when players download free demos of games that are not out yet. For indie studios it is often their best shot at being noticed.\n\nValve's reason was a \"recent substantial increase\" in games, demos and add-ons shipping on Steam. SteamDB counted about 2,000 new releases in October 2025 and 3,765 in October 2026. The October fest alone had 7,240 demos, 65% more than the June edition. Reviews that should take 3 to 5 business days are stretching into weeks for some developers.\n\nValve's statement never mentions AI, but many in the industry point to games built quickly with AI tools as the cause.\n\nThere will be no replacement fest. Games registered for February are moved out and can join the June 14-21 fest, but only if they are still unreleased by then. Valve says it is improving its submission tools and hiring more reviewers.\n\nFor small studios that planned a launch around February, the calendar just changed.\n\nSource: Valve (Steamworks), Ars Technica, Make Tech Easier",
+  "hashtags": [
+    "#steam",
+    "#gaming",
+    "#indiegames",
+    "#ai",
+    "#videogames"
+  ]
+}
