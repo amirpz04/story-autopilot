@@ -1369,8 +1369,9 @@
     "url": "https://cdn.jsdelivr.net/gh/amirpz04/story-autopilot@f5d0ba18e494c53a21ae59f1376f95a1e34529b2/20261202-094629-2026-12-02-02.mp4"
   },
   "2026-12-02-03": {
-    "attempts": 0,
+    "attempts": 1,
     "credit": "The Long Dark by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+    "error": "Instagram API error 400 on 17841415004854249/media: {\"error\":{\"message\":\"(#10) Requires instagram_content_publish permission to manage the object\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ArONo",
     "file": "20261202-094858-2026-12-02-03.mp4",
     "made_at": "2026-12-02T09:50:49.299155+00:00",
     "music": "the-long-dark.m4a",
