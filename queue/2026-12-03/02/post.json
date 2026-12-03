@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-03-02",
+  "date": "2026-12-03",
+  "slot": null,
+  "reel_slot": 5,
+  "title": "Google launches Gemini 4 Live: 0.39-second replies and proactive video that speaks up when a camera scene changes",
+  "category": "apps",
+  "tags": {
+    "headline": "direct image",
+    "end": "open question",
+    "lane": "news"
+  },
+  "scores": {
+    "hook": 8,
+    "surprise": 8,
+    "emotion": 7,
+    "shareability": 8,
+    "talkability": 8,
+    "no_context": 8,
+    "freshness": 9
+  },
+  "sources": [
+    {
+      "name": "Google blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+    }
+  ],
+  "verification": "Google blog (Dec 2, 2026, Gemini Audio Team): Gemini 4 Live cuts time to first audio by over 3x vs Gemini 3.8 Live, 0.39 s down from over 1 s; proactive video analyzes live camera or screen feed and speaks up when the scene changes, toggle in Google AI Studio and preview in Gemini Live API (developers); Aira (connects blind/low-vision users with visual interpreters) testing a prototype with trusted testers: describing surroundings, spotting a dropped cloth, identifying clothing as it enters the frame; Gemini 4 Live Translate start time from over 3 s to under 2 s, 70+ languages, Google Translate on Android and iOS with any headphones; SynthID watermark on all audio; eyewear launches December 10. The Verge (Dec 2, 2026): confirms 3x faster, proactive video for developers, Aira testing, translation wait over 3 s to 2 s, Google smart glasses December 10, Gemini 4 Live available in Gemini app and Search Live, SynthID watermark.",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "GOOGLE AI",
+      "headline": "This AI watches your camera and speaks up first.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Mountain_View_%28CA%2C_USA%29%2C_Charleston_Road%2C_Google-Schild_--_2022_--_2896.jpg/3840px-Mountain_View_%28CA%2C_USA%29%2C_Charleston_Road%2C_Google-Schild_--_2022_--_2896.jpg",
+        "credit": "Photo: Google sign in Mountain View, California. Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "text": "Google's new Gemini 4 Live can watch a live camera or screen and talk when something changes.\nNo question needed."
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "First testers: Aira, a service for blind and low-vision people.\nIts prototype describes surroundings, spots a dropped cloth and names clothes as they come into view.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/White_cane_in_Tokyo_area_-_Aug_31_2019.jpeg/3840px-White_cane_in_Tokyo_area_-_Aug_31_2019.jpeg",
+        "credit": "Illustrative photo: a white cane in Tokyo, Japan. Nesnad / Wikimedia Commons, CC BY 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "text": "It's fast, too: it starts answering in 0.39 seconds, down from over 1 second.\nGoogle says that's more than 3 times quicker than the last version."
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "Its translation twin starts speaking in under 2 seconds, down from over 3.\nIt covers 70+ languages in the Google Translate app, with any headphones.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Headphones_used_for_simultaneous_interpretation_in_the_European_Parliament.jpg/3840px-Headphones_used_for_simultaneous_interpretation_in_the_European_Parliament.jpg",
+        "credit": "Illustrative photo: translation headphones at the European Parliament. European Parliament / Wikimedia Commons, CC BY 4.0"
+      }
+    },
+    {
+      "type": "end",
+      "text": "For now, the speak-up-first video mode is only for developers.\nEvery voice it makes carries a hidden watermark that marks it as AI.\nWould you want an assistant that talks before you ask?"
+    }
+  ],
+  "caption": "Most AI assistants sit quietly until you ask them something. Google's newest one is built to notice things on its own.\n\nOn December 2, Google released Gemini 4 Live, the voice version of its Gemini AI. Its new \"proactive video\" mode looks at a live camera or screen feed and speaks up when the scene changes. Right now it is a toggle for developers in Google AI Studio and a preview in the Gemini Live API.\n\nThe first real test is with Aira, a service that connects blind and low-vision people with human visual interpreters. In a prototype with trusted testers, the AI describes a user's surroundings, spots a dropped cloth and names clothing as it enters the frame.\n\nSpeed is the other headline. Google says the model starts replying in 0.39 seconds, more than 3 times faster than Gemini 3.8 Live. Gemini 4 Live Translate now starts in under 2 seconds instead of over 3, across 70+ languages, in the Google Translate app on Android and iPhone with any headphones.\n\nNext up: Google's smart glasses launch December 10 with the same models built in. All audio carries a SynthID watermark so it can be identified as AI.\n\nHelpful guide or one more voice in your ear?\n\nSource: Google, The Verge",
+  "hashtags": [
+    "#google",
+    "#gemini",
+    "#ai",
+    "#accessibility",
+    "#technews"
+  ]
+}

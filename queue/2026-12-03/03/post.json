@@ -1,0 +1,87 @@
+{
+  "id": "2026-12-03-03",
+  "date": "2026-12-03",
+  "slot": null,
+  "reel_slot": 1,
+  "title": "Cochrane review: turmeric supplements give little to no knee osteoarthritis pain relief; 10 trials set aside over trustworthiness",
+  "category": "health",
+  "tags": {
+    "headline": "myth flip",
+    "end": "expert quote",
+    "lane": "news"
+  },
+  "scores": {
+    "hook": 8,
+    "surprise": 8,
+    "emotion": 6,
+    "shareability": 9,
+    "talkability": 8,
+    "no_context": 9,
+    "freshness": 7
+  },
+  "sources": [
+    {
+      "name": "Cochrane",
+      "url": "https://www.cochrane.org/about-us/news/new-evidence-questions-benefits-turmeric-knee-arthritis"
+    },
+    {
+      "name": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014715.htm"
+    }
+  ],
+  "verification": "Cochrane news release (Nov 18, 2026) and review CD014683 (Shirinsky et al., Cochrane Database of Systematic Reviews 2026 Issue 11): nine trials, 1,245 people with knee osteoarthritis; vs placebo turmeric may give little to no improvement in pain, function or quality of life (may improve participant global assessment of success); not shown more effective than NSAIDs (ibuprofen, diclofenac) or paracetamol/acetaminophen; 10 trials raised trustworthiness concerns, placed in awaiting classification and excluded; earlier more positive reviews used broader selections without the same screening; certainty low (efficacy), very low (harms); trials 4 weeks to 3 months. ScienceDaily (posted Dec 1, 2026, from Cochrane materials): same numbers, countries Australia, Belgium, India, Thailand, ages 52-62, two-thirds women, Shirinsky quote 'I would not routinely recommend turmeric supplements to my patients with knee osteoarthritis.' News lane, rung 2 (review released Nov 18-19, widely reported through Dec 1).",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "HEALTH",
+      "headline": "Turmeric for knee pain? 10 studies didn't make the cut.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Turmeric_Root_and_Turmeric_Powder.jpg/3840px-Turmeric_Root_and_Turmeric_Powder.jpg",
+        "credit": "Photo: turmeric root and powder. formulatehealth / Wikimedia Commons, CC BY 2.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "Cochrane, a group known for weighing medical evidence, screened the turmeric trials for trustworthiness first.\nTen raised red flags and were left out.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Curcuma_longa_roots.jpg/3840px-Curcuma_longa_roots.jpg",
+        "credit": "Photo: fresh turmeric (Curcuma longa) roots. Simon A. Eugster / Wikimedia Commons, CC BY-SA 3.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "That left nine trials with 1,245 people who have knee osteoarthritis.\nVersus a placebo, turmeric gave little to no real improvement in pain or daily function.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Osteoarthritis_on_X-ray.jpg",
+        "credit": "Photo: knee osteoarthritis on X-ray. James Heilman, MD / Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "text": "It wasn't shown to beat ibuprofen-type painkillers or acetaminophen either.\nThe trials ran from just 4 weeks to 3 months."
+    },
+    {
+      "type": "text",
+      "layout": "full",
+      "text": "So why did older reviews sound hopeful?\nThey included a wider range of studies and didn't run the same trust checks.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Starr-140925-1977-Curcuma_longa-flowering_habit-Pali_o_Waipio_Huelo-Maui_%2825128294462%29.jpg",
+        "credit": "Photo: a flowering turmeric plant in Maui, Hawaii. Forest and Kim Starr / Wikimedia Commons, CC BY 3.0 US"
+      }
+    },
+    {
+      "type": "end",
+      "text": "Lead author and rheumatologist Ivan Shirinsky: \"I would not routinely recommend turmeric supplements to my patients with knee osteoarthritis.\"\nIn the curry, it's still great."
+    }
+  ],
+  "caption": "The surprise in this review isn't only the answer. It's how many studies got set aside before the math even started.\n\nCochrane, an international network that pools medical trials, looked at turmeric supplements for knee osteoarthritis, the wear-and-tear arthritis that makes knees ache and stiffen. Before including any trial, the team ran a trustworthiness check. Ten trials raised concerns and were put on hold while the reviewers asked their authors for answers.\n\nNine trials with 1,245 people remained, run in Australia, Belgium, India and Thailand. Compared with a placebo, turmeric may bring little to no meaningful improvement in pain, function or quality of life. It was not shown to work better than anti-inflammatory painkillers like ibuprofen, or acetaminophen.\n\nEarlier reviews were more upbeat, but they used a wider set of studies without the same screening. The authors rate their confidence as low, and lower still on side effects, and the trials lasted only 4 weeks to 3 months.\n\nLead author Ivan Shirinsky says he would not routinely recommend turmeric pills for knee osteoarthritis, but would help a patient who asks weigh what is known. Talk to your doctor before changing any treatment.\n\nSource: Cochrane, ScienceDaily",
+  "hashtags": [
+    "#health",
+    "#turmeric",
+    "#arthritis",
+    "#science",
+    "#wellness"
+  ]
+}

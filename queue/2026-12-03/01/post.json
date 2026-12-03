@@ -1,0 +1,87 @@
+{
+  "id": "2026-12-03-01",
+  "date": "2026-12-03",
+  "slot": null,
+  "reel_slot": 3,
+  "title": "Amazon to pay California $20.6 million over hazardous waste and customer data found in its trash",
+  "category": "business",
+  "tags": {
+    "headline": "scale",
+    "end": "quote",
+    "lane": "news"
+  },
+  "scores": {
+    "hook": 9,
+    "surprise": 8,
+    "emotion": 8,
+    "shareability": 8,
+    "talkability": 8,
+    "no_context": 9,
+    "freshness": 8
+  },
+  "sources": [
+    {
+      "name": "California Attorney General",
+      "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-and-district-attorney-partners-secure-over-20-million"
+    },
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/"
+    }
+  ],
+  "verification": "California AG press release (Dec 1, 2026): Amazon to pay $20,597,000 in civil penalties and costs, pending court approval; AG Bonta plus 7 DAs (Alameda, Sacramento, San Bernardino, San Joaquin, San Mateo, Riverside, Yolo); since 2017 over 50 waste inspections at 25 facilities in six counties, over six years; Amazon runs 200+ CA facilities; thousands of presumptively hazardous items (household batteries, aerosol cans, electronic devices with circuit boards, gardening chemicals, surfactants); confidential customer information and OTC products with drug information (medical waste under state law) in the waste; violations significantly decreased since 2020; third-party audits for five years and training. Ars Technica (Dec 2, 2026): same numbers; Amazon admitted no guilt; hazardous waste in one central area inspected weekly; annual audits of entire trash compactor contents at at least 10% of CA facilities; personal info shredded/erased before disposal; Freitas quote 'Convenience for the consumer can never come at the expense of illegal dumping or exposed personal data.' Facility photos are illustrative (not tied to a specific violation).",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "AMAZON",
+      "headline": "Inspectors spent six years going through Amazon's trash.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Amazon_delivery_station.jpg/3840px-Amazon_delivery_station.jpg",
+        "credit": "Illustrative photo: an Amazon delivery station. Wikideas1 / Wikimedia Commons, CC0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "full",
+      "text": "They found thousands of items that count as hazardous waste.\nBatteries, aerosol cans, gardening chemicals and electronics with circuit boards, thrown out like regular trash.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Spray_cans_2.jpg/1920px-Spray_cans_2.jpg",
+        "credit": "Illustrative photo: aerosol spray cans. ubahnverleih / Wikimedia Commons, CC0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "Customers' private information was in the garbage too.\nSo were over-the-counter medicines with drug labels, which California law treats as medical waste.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Amazon_Box_%28Picture_2%29.JPG/1920px-Amazon_Box_%28Picture_2%29.JPG",
+        "credit": "Illustrative photo: an Amazon box. Matthew Paul Argall / Wikimedia Commons, CC BY-SA 3.0"
+      }
+    },
+    {
+      "type": "text",
+      "text": "The checks began in 2017: more than 50 inspections at 25 Amazon sites in six California counties.\nAmazon runs over 200 facilities in the state."
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "Now Amazon will pay $20,597,000, if a judge approves.\nIt admits no wrongdoing. Outside audits for five years, and personal data must be shredded or erased before it's tossed.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Amazon_Delivery_station_in_Palatine%2C_Illinois.jpg/3840px-Amazon_Delivery_station_in_Palatine%2C_Illinois.jpg",
+        "credit": "Illustrative photo: an Amazon delivery station in Palatine, Illinois. Mysterymanblue / Wikimedia Commons, CC0"
+      }
+    },
+    {
+      "type": "end",
+      "text": "San Joaquin County's DA: \"Convenience for the consumer can never come at the expense of illegal dumping or exposed personal data.\"\nThe state says violations have dropped sharply since 2020."
+    }
+  ],
+  "caption": "The investigation started with a simple idea: look inside the dumpsters.\n\nSince 2017, California inspectors carried out more than 50 waste inspections at 25 Amazon facilities in six counties. They documented thousands of items that the state says were presumptively hazardous waste: household batteries, aerosol cans, gardening chemicals, cleaning ingredients and electronics with circuit boards.\n\nThey also found confidential customer information in the trash, plus over-the-counter products with drug information, which California classifies as medical waste.\n\nOn December 1, Attorney General Rob Bonta and seven county district attorneys announced the deal: $20,597,000 in penalties and costs, pending court approval. Amazon admitted no guilt and has cut violations significantly since 2020, the state says.\n\nThe settlement also sets rules: hazardous waste kept in one central area and checked weekly, yearly audits of entire trash compactors at some sites, independent audits for five years, training for workers, and personal data shredded or erased before disposal.\n\nAmazon has more than 200 facilities in California. That is a lot of dumpsters.\n\nSource: California Attorney General, Ars Technica",
+  "hashtags": [
+    "#amazon",
+    "#california",
+    "#recycling",
+    "#privacy",
+    "#business"
+  ]
+}
