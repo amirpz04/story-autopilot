@@ -1415,12 +1415,17 @@
   },
   "2026-12-03-03": {
     "attempts": 0,
+    "cover": "frame at 2.2 s",
     "credit": "Permafrost by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+    "error": "",
     "file": "20261203-094444-2026-12-03-03.mp4",
     "made_at": "2026-12-03T09:46:23.694920+00:00",
+    "media_id": "18354850177271066",
     "music": "permafrost.m4a",
+    "permalink": "https://www.instagram.com/reel/Dgfd6CfNuKq/",
+    "posted_at": "2026-12-03T15:37:59.856974+00:00",
     "raw_url": "https://raw.githubusercontent.com/amirpz04/story-autopilot/0d16cd63025367d6f5f24a763facf5eb342aa374/20261203-094444-2026-12-03-03.mp4",
-    "status": "made",
+    "status": "posted",
     "url": "https://cdn.jsdelivr.net/gh/amirpz04/story-autopilot@0d16cd63025367d6f5f24a763facf5eb342aa374/20261203-094444-2026-12-03-03.mp4"
   },
   "demo-02": {
