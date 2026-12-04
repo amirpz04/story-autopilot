@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-04-03",
+  "date": "2026-12-04",
+  "slot": null,
+  "reel_slot": 1,
+  "title": "GSK starts ZOSTER-133, a 16,000-person phase 3 trial testing whether the shingles vaccine Shingrix cuts heart attacks and strokes",
+  "category": "health",
+  "tags": {
+    "headline": "number plus question",
+    "end": "timeline twist",
+    "lane": "news"
+  },
+  "scores": {
+    "hook": 8,
+    "surprise": 8,
+    "emotion": 7,
+    "shareability": 8,
+    "talkability": 7,
+    "no_context": 8,
+    "freshness": 9
+  },
+  "sources": [
+    {
+      "name": "GSK",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-starts-phase-iii-trial-to-determine-if-shingrix-recombinant-zoster-vaccine-reduces-risk-of-heart-attack-and-stroke/"
+    },
+    {
+      "name": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT07872046"
+    },
+    {
+      "name": "NIHR Oxford Biomedical Research Centre",
+      "url": "https://oxfordbrc.nihr.ac.uk/shingles-vaccine-linked-to-lower-risk-of-cardiovascular-events-study-finds/"
+    }
+  ],
+  "verification": "GSK press release (Dec 3, 2026): started ZOSTER-133 (NCT07872046), phase III randomized observer-blind placebo-controlled; over 16,000 participants 1:1 Shingrix or placebo; more than 25 countries; adults 50+ with established cardiovascular disease or at least two risk factors; endpoint first heart attack, stroke or cardiovascular death; real-world studies link the vaccine to fewer heart attacks and strokes but analysed past data and do not prove cause and effect; not indicated for CV risk; up to 1 in 3 adults develop shingles; over 90% of adults carry the dormant virus. ClinicalTrials.gov record: 16,390 estimated enrollment, 2 doses at Day 1 and Month 2, estimated completion November 26, 2032. Oxford BRC (Aug 26, 2026, Nature Medicine, Taquet): over 70,000 US people aged 60+, Shingrix vs older Zostavax, 7 years, 10% lower ischaemic heart disease, 9% lower overall CVD burden, 12% lower heart failure; trials needed. Reuters/STAT/Fierce headlines confirm Dec 3 launch.",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "HEALTH",
+      "headline": "16,000 people will test if a shingles shot protects hearts.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Spangdahlem_Airmen_roll_up_their_sleeves_for_readiness_during_annual_shot_drive_%289374876%29.jpg/3840px-Spangdahlem_Airmen_roll_up_their_sleeves_for_readiness_during_annual_shot_drive_%289374876%29.jpg",
+        "credit": "Illustrative photo: a vaccination at Spangdahlem Air Base. U.S. Air Force photo by Senior Airman Demi M. Eber / Wikimedia Commons, Public domain"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "Drugmaker GSK just started a giant trial of its shingles vaccine, Shingrix.\nThe target isn't shingles. It's heart attacks and strokes.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Shingles_vaccines.jpg/1920px-Shingles_vaccines.jpg",
+        "credit": "Photo: shingles vaccines. Whispyhistory / Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "text": "Volunteers are 50 or older, with heart disease or at least 2 risk factors, in more than 25 countries.\nHalf get Shingrix. Half get a placebo."
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "Why test it? A US study of over 70,000 people 60 and older found Shingrix users had 10% less coronary heart disease than people given an older shingles shot.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Coronary_CT_Angiography_Scan.jpg/1920px-Coronary_CT_Angiography_Scan.jpg",
+        "credit": "Illustrative photo: a coronary CT scan of the heart. Goleisureintl / Wikimedia Commons, CC BY 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "text": "But studies that look back at records can't prove the shot caused it, GSK says.\nOnly a placebo trial like this one can."
+    },
+    {
+      "type": "text",
+      "layout": "full",
+      "text": "Shingles comes from the chickenpox virus, which hides in over 90% of adults.\nUp to 1 in 3 people will get the painful rash.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Herpes_zoster%2C_elbow.jpg/3840px-Herpes_zoster%2C_elbow.jpg",
+        "credit": "Photo: a shingles rash. Asvmdrn / Wikimedia Commons, CC BY-SA 3.0"
+      }
+    },
+    {
+      "type": "end",
+      "text": "Don't hold your breath: the estimated finish date is November 2032.\nFor now, Shingrix is approved for shingles only.\nSend this to the person over 50 who keeps putting off the shot."
+    }
+  ],
+  "caption": "Shingrix was made to stop a painful rash. GSK now wants to know if it also stops something far more dangerous.\n\nOn December 3, 2026, the British drugmaker started ZOSTER-133, a trial of more than 16,000 adults aged 50 and older who already have heart disease or at least two risk factors. They get two doses of either Shingrix or a placebo, two months apart, and doctors track who has a heart attack, a stroke or dies of heart disease. The trial runs in more than 25 countries.\n\nThe idea comes from real-world data. In August, Oxford researchers looked at US health records of over 70,000 people aged 60 and older. Those who got Shingrix had 9% less heart and blood vessel disease overall, 10% less coronary heart disease and 12% less heart failure over seven years than people given Zostavax, an older shingles vaccine. But record studies look backward and can't prove cause and effect. That's the gap this trial is built to close.\n\nShingles itself is common: the chickenpox virus sleeps in over 90% of adults, and up to 1 in 3 will get shingles in their lifetime.\n\nThe trial's estimated finish date is November 2032, and Shingrix is not approved to protect the heart. It is a long wait for a big answer.\n\nSource: GSK, ClinicalTrials.gov, NIHR Oxford Biomedical Research Centre",
+  "hashtags": [
+    "#Health",
+    "#Vaccines",
+    "#HeartHealth",
+    "#Shingles"
+  ]
+}

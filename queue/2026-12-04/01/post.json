@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-04-01",
+  "date": "2026-12-04",
+  "slot": null,
+  "reel_slot": 3,
+  "title": "WhatsApp logs out compromised iPhones and will require vulnerable iOS versions to update; Telegram warns of mass iPhone hacking via malicious websites",
+  "category": "apps",
+  "tags": {
+    "headline": "direct address",
+    "end": "send nudge",
+    "lane": "news"
+  },
+  "scores": {
+    "hook": 9,
+    "surprise": 8,
+    "emotion": 8,
+    "shareability": 9,
+    "talkability": 8,
+    "no_context": 9,
+    "freshness": 9
+  },
+  "sources": [
+    {
+      "name": "SecurityWeek",
+      "url": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/"
+    },
+    {
+      "name": "Malwarebytes",
+      "url": "https://www.malwarebytes.com/blog/mobile/2026/12/whatsapp-will-block-vulnerable-iphones-unless-you-update-ios"
+    }
+  ],
+  "verification": "SecurityWeek (Dec 2, 2026): Pavel Durov quote 'iPhone users are being hacked on a massive scale' and 'Just opening a website can be enough to get you hacked'; Telegram shows an update warning on older iOS; WhatsApp head Kunal Shah quote 'A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website' and 'Please update your iOS today'; WhatsApp logs out accounts with signs of compromise until iOS is updated; FAQ: 'all users running a vulnerable iOS version will be required to update' and new registrations need a secure iOS; minimum iOS 15.5 from Nov 30, 2026; neither company shared numbers or details. Malwarebytes (Dec 2, 2026): same logout/update/in-app warning steps; 'Over the coming weeks, everyone on a vulnerable iOS version will have to update'; WhatsApp did not publish exact version cutoffs; iOS 27.2.1 and 26.7.3 released Nov 9 for iPhone 11 and later, iOS 18.7.12 for XS/XS Max/XR; if a phone no longer gets security updates WhatsApp may eventually lock you out; advice to retire such devices; update path Settings > General > Software Update. Android not affected (CyberInsider). Claim check: no count of victims stated; 'some' users logged out.",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "SECURITY",
+      "headline": "Old iPhone? WhatsApp may lock you out soon.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/IPhone_6s%2C_iPhone_8_plus_and_iPhone_X.jpg/3840px-IPhone_6s%2C_iPhone_8_plus_and_iPhone_X.jpg",
+        "credit": "Illustrative photo: older iPhones. freestocks.org / Wikimedia Commons, CC0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "WhatsApp has started logging out iPhone users whose accounts show signs of a hack.\nThey can't sign back in until they update iOS.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/IPhone_6s_-_rear_view-92671.jpg/1920px-IPhone_6s_-_rear_view-92671.jpg",
+        "credit": "Illustrative photo: an iPhone 6s. Raimond Spekking / Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "The reason, says WhatsApp head Kunal Shah: a flaw in older iOS lets malware into your iPhone \"simply by visiting a malicious website.\"\nNo download, no extra click.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Kunal_Shah_in_FreeCharge_T-Shirt_%28cropped%29.jpg/1920px-Kunal_Shah_in_FreeCharge_T-Shirt_%28cropped%29.jpg",
+        "credit": "Photo: Kunal Shah. Kaustubha Dahibhate / Wikimedia Commons, CC BY-SA 3.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "full",
+      "text": "Telegram's founder Pavel Durov went further: \"iPhone users are being hacked on a massive scale.\"\nTelegram now shows its own update warning.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Pavel_Durov_2015.jpg/1920px-Pavel_Durov_2015.jpg",
+        "credit": "Photo: Pavel Durov in 2015. TechCrunch / Wikimedia Commons, CC BY 2.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "Next, over the coming weeks: everyone on a vulnerable iOS version must update to keep using WhatsApp, even with no sign of attack.\nNew sign-ups too.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/IPhone_XR.jpg/1920px-IPhone_XR.jpg",
+        "credit": "Illustrative photo: an iPhone XR. Asdaiang14453 / Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "end",
+      "text": "The fix is free: Settings, General, Software Update.\nIf your iPhone no longer gets updates, security experts say it's time to retire it.\nSend this to the person in your family still on an old iPhone."
+    }
+  ],
+  "caption": "Neither WhatsApp nor Telegram has said who is behind the attacks or how many phones were hit. But both are now pushing iPhone users to update, fast.\n\nWhatsApp says it is logging out accounts that show signs of compromise. Those people must update iOS before they can sign back in. Users on a vulnerable version also see an in-app warning, and over the coming weeks everyone on one will have to update to keep using the app, even with no sign of attack. New accounts will need a secure iOS version too. Android phones are not part of this rule.\n\nWhatsApp head Kunal Shah put it plainly: \"Please update your iOS today.\" Telegram founder Pavel Durov warned that \"just opening a website can be enough to get you hacked.\"\n\nSeparately, since November 30, 2026, WhatsApp only runs on iOS 15.5 or newer. WhatsApp has not published which versions it treats as vulnerable, so meeting that minimum does not mean you're safe.\n\nApple's newest updates (iOS 27.2.1, and iOS 26.7.3 for those who stayed on 26) came out November 9 for the iPhone 11 and later. The iPhone XS, XS Max and XR get iOS 18.7.12. Phones too old for any security update are the real problem: WhatsApp may eventually lock them out.\n\nFive minutes in Settings beats losing your chats.\n\nSource: SecurityWeek, Malwarebytes",
+  "hashtags": [
+    "#WhatsApp",
+    "#iPhone",
+    "#CyberSecurity",
+    "#TechNews"
+  ]
+}

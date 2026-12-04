@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-04-02",
+  "date": "2026-12-04",
+  "slot": null,
+  "reel_slot": 5,
+  "title": "Queue physics: stepping forward on 2-meter floor marks walks you into the breath cloud of the person ahead (Ben-Gurion/Princeton, PLOS ONE)",
+  "category": "science",
+  "tags": {
+    "headline": "myth flip",
+    "end": "quote plus catch",
+    "lane": "news"
+  },
+  "scores": {
+    "hook": 9,
+    "surprise": 9,
+    "emotion": 7,
+    "shareability": 9,
+    "talkability": 8,
+    "no_context": 9,
+    "freshness": 9
+  },
+  "sources": [
+    {
+      "name": "PLOS ONE",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0350974"
+    },
+    {
+      "name": "The SciVerse",
+      "url": "https://thesciverse.org/queue-airborne-virus-breath-cloud-physics-study/"
+    }
+  ],
+  "verification": "PLOS ONE paper 'Public health strategy to minimize infection spread of airborne diseases in a queue setting' (Dahan, Wang, Stone, Meir; dated Dec 2, 2026), read directly: queue marks 2 meters apart 'may, in fact, be counter-effective', as the queue progresses each person steps into the aerosol cloud just exhaled by the person in front; PIV experiments show exhaled air moves forward 40-50 cm before slowing to background; compares one long queue vs several shorter ones with same total waiting time; inhaled dose is nonmonotonic in step time; typical air exchange: split into shorter queues; poor ventilation plus fast service: single pooled queue may be preferable; mentions measles and whooping cough outbreaks; supermarkets and airport security lines as examples. The SciVerse (Dec 3, 2026): Ben-Gurion University and Princeton; high-speed lasers filmed breath and speech plus 3D simulations; Meir quote 'Public health rules must reflect the physical realities of airborne fluid flow' and 'without adding a single minute to overall wait times'; limitation: lab imaging and simulations, no infections measured. Used 40-50 cm (paper) not 40-60 cm (press).",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "PHYSICS",
+      "headline": "Those pandemic floor stickers may have backfired.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Social_Distancing_Floor_Sticker_at_Walmart_August_2020.jpg/1920px-Social_Distancing_Floor_Sticker_at_Walmart_August_2020.jpg",
+        "credit": "Photo: a distancing sticker at Walmart, August 2020. TaurusEmerald / Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "Physicists filmed people breathing and talking with high-speed lasers.\nEach breath shoots forward about a foot and a half (40-50 cm), then hangs in the air.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Snowboarders_breath_on_a_cold_day_%28Unsplash%29.jpg/3840px-Snowboarders_breath_on_a_cold_day_%28Unsplash%29.jpg",
+        "credit": "Illustrative photo: breath on a cold day. Alain Wong / Wikimedia Commons, CC0"
+      }
+    },
+    {
+      "type": "text",
+      "text": "The trouble starts when the line moves.\nYou step onto the next mark, right into the cloud the person ahead just breathed out."
+    },
+    {
+      "type": "text",
+      "layout": "full",
+      "text": "So the 6.5-foot (2 m) gaps don't keep you out of it.\nThe team writes that marks like these \"may, in fact, be counter-effective.\"",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Schiphol_Airport_Queues_to_the_Security_Control_June_2022.jpg/3840px-Schiphol_Airport_Queues_to_the_Security_Control_June_2022.jpg",
+        "credit": "Illustrative photo: security lines at Schiphol Airport, Netherlands. Ymblanter / Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "Their fix keeps total wait time the same.\nIn well-ventilated stores, split one long line into several short ones.\nIn stuffy rooms with fast cashiers, one quick line is better.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Check_out_line.jpg/3840px-Check_out_line.jpg",
+        "credit": "Illustrative photo: a checkout line. Kurt Kaiser / Wikimedia Commons, CC0"
+      }
+    },
+    {
+      "type": "end",
+      "text": "Lead physicist Yigal Meir: \"Public health rules must reflect the physical realities of airborne fluid flow.\"\nThe catch: this is airflow modeling, not counted infections."
+    }
+  ],
+  "caption": "The riskiest moment in a line may not be standing still. It's the shuffle forward.\n\nPhysicists from Ben-Gurion University in Israel and Princeton University filmed human breathing and speech with high-speed lasers, then ran 3D computer simulations of a typical indoor line. Each exhaled breath pushed forward about 40 to 50 centimeters, roughly a foot and a half, then lost its push and lingered as a slowly spreading cloud.\n\nThat creates a problem for the floor marks used during COVID. When the line moves, each person steps onto the next mark, straight into the air the person ahead just breathed out. The study, published December 2, 2026 in PLOS ONE, says those 2-meter marks may have done more harm than good.\n\nThe team's answer depends on the air. With typical ventilation, several short lines are safer than one long one, because people move less often and the cloud has time to clear. In poorly ventilated rooms, one fast single line can be better. Either way, total waiting time stays the same.\n\nThe researchers point to recent measles and whooping cough outbreaks as reasons this still matters. The limit: they tracked air, not actual infections.\n\nNext time the line moves, maybe give it a second.\n\nSource: PLOS ONE, The SciVerse",
+  "hashtags": [
+    "#Science",
+    "#Physics",
+    "#Health",
+    "#ScienceNews"
+  ]
+}
