@@ -1436,12 +1436,17 @@
   },
   "2026-12-04-01": {
     "attempts": 0,
+    "cover": "frame at 2.2 s",
     "credit": "Life In Silico by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+    "error": "",
     "file": "20261204-095633-2026-12-04-01.mp4",
     "made_at": "2026-12-04T09:58:58.254920+00:00",
+    "media_id": "18118918142027015",
     "music": "life-in-silico.m4a",
+    "permalink": "https://www.instagram.com/reel/DgircnmB77j/",
+    "posted_at": "2026-12-04T21:34:03.351059+00:00",
     "raw_url": "https://raw.githubusercontent.com/amirpz04/story-autopilot/af5c62ffe88b22d31d643f21e95e87dacace8dc9/20261204-095633-2026-12-04-01.mp4",
-    "status": "made",
+    "status": "posted",
     "url": "https://cdn.jsdelivr.net/gh/amirpz04/story-autopilot@af5c62ffe88b22d31d643f21e95e87dacace8dc9/20261204-095633-2026-12-04-01.mp4"
   },
   "2026-12-04-02": {
