@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-05-02",
+  "date": "2026-12-05",
+  "slot": null,
+  "reel_slot": 5,
+  "title": "Brazil's ANAC certifies Embraer's automatic takeoff system (EATS) on the E195-E2, the first airliner approved for software-flown takeoff rotation",
+  "category": "inventions",
+  "tags": {
+    "headline": "one-word reveal",
+    "end": "stakes plus status",
+    "lane": "news"
+  },
+  "scores": {
+    "hook": 8,
+    "surprise": 8,
+    "emotion": 7,
+    "shareability": 8,
+    "talkability": 9,
+    "no_context": 8,
+    "freshness": 9
+  },
+  "sources": [
+    {
+      "name": "New Atlas",
+      "url": "https://newatlas.com/aircraft/embraer-auto-takeoff-system-eats-commerical-certification/"
+    },
+    {
+      "name": "Airdata News",
+      "url": "https://www.airdatanews.com/embraer-e195-e2-becomes-first-commercial-jet-certified-for-automatic-takeoffs/"
+    },
+    {
+      "name": "Flying Magazine",
+      "url": "https://www.flyingmag.com/brazil-certifies-embraer-auto-takeoff-e195-e2/"
+    }
+  ],
+  "verification": "New Atlas (Dec 5, 2026, source Embraer): ANAC certified Embraer Auto Takeoff System (EATS) on a commercial aircraft for the first time; unveiled at Farnborough 2024; software in the E195-E2 fly-by-wire; crew aligns aircraft, arms system, engages auto-throttle and sets takeoff thrust; at takeoff speed EATS rotates the aircraft and controls pitch and bank along the programmed departure profile; crew monitors, ready to intervene; for short runways, hot-and-high, steep climb-outs, noise limits; certification applies to Brazil only, FAA must validate separately; Embraer CTO says first to certify such a system on a transport category airplane. Airdata News: announced Nov 30, 2026; more consistent runway distance and climb profile; Embraer's 2024 estimate of up to 350 nm extra range for an E195-E2 out of London City, depending on conditions; FAA proposed special conditions in October; LATAM ordered 24 E195-E2. Flying Magazine (Nov 30): LATAM planned launch customer; FAA developing special conditions. 350 nm = about 400 statute miles.",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "AVIATION",
+      "headline": "Approved: an airliner that lifts itself off the runway.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Embraer_E195-E2%2C_Air_Show_2019%2C_Le_Bourget_%28SIAE0998%29.jpg/3840px-Embraer_E195-E2%2C_Air_Show_2019%2C_Le_Bourget_%28SIAE0998%29.jpg",
+        "credit": "Photo: Embraer E195-E2. Matti Blume / Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "text": "On November 30, 2026, Brazil's aviation regulator certified Embraer's automatic takeoff system on its E195-E2 jet.\nEmbraer says it's the first airliner cleared for it."
+    },
+    {
+      "type": "text",
+      "layout": "full",
+      "text": "Pilots line the jet up, arm the system and set takeoff power.\nAt takeoff speed, the software raises the nose and flies the first climb.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Embraer_E195-E2_cockpit.jpg/3840px-Embraer_E195-E2_cockpit.jpg",
+        "credit": "Photo: E195-E2 cockpit. EneasMx / Wikimedia Commons, CC BY 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "text": "Why bother? Takeoff is one of the hardest moments of any flight.\nA machine does it the same way every time, so runway use and climb are more predictable."
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "That helps at tough airports: short runways, hot weather, strict noise rules.\nFor London City Airport, Embraer estimated up to about 400 miles of extra range.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Runway_at_London_City_Airport_-_2026-04-12.jpg/3840px-Runway_at_London_City_Airport_-_2026-04-12.jpg",
+        "credit": "Photo: London City Airport runway. Matt Brown / Wikimedia Commons, CC BY 4.0"
+      }
+    },
+    {
+      "type": "end",
+      "text": "The pilots aren't off duty: they watch every second, ready to take over.\nFor now it's approved in Brazil only. The FAA is still writing its rules."
+    }
+  ],
+  "caption": "Autopilots usually switch on after the wheels leave the ground. This one does the liftoff itself.\n\nOn November 30, 2026, Brazil's civil aviation agency, ANAC, certified Embraer's Auto Takeoff System on the E195-E2, the largest jet in the Brazilian planemaker's newest family. Embraer says it is the first airliner certified for automatic takeoffs.\n\nHere's how it works. The crew lines up on the runway, arms the system and sets takeoff thrust. When the jet reaches takeoff speed, the software pulls the nose up and steers pitch and bank along a programmed climb. The crew watches the whole time, ready to grab the controls.\n\nThe point is consistency. A takeoff flown the same way every time uses a predictable amount of runway, which matters at short, hot or noise-limited airports. Embraer estimated in 2024 that it could add up to 350 nautical miles of range for an E195-E2 leaving London City Airport, depending on conditions.\n\nThe approval only covers Brazil. The FAA proposed special rules in October, and Europe must sign off too. Launch customer LATAM has 24 of the jets on order.\n\nWould you board knowing the computer handles the liftoff?\n\nSource: New Atlas, Airdata News, Flying Magazine",
+  "hashtags": [
+    "#aviation",
+    "#engineering",
+    "#airplanes",
+    "#technology"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-05-03",
+  "date": "2026-12-05",
+  "slot": null,
+  "reel_slot": 1,
+  "title": "OHSU study in Science Advances: low sounds make distant parts of the guinea pig cochlea vibrate in sync, challenging Bekesy's Nobel-winning place code",
+  "category": "science",
+  "tags": {
+    "headline": "myth nuance",
+    "end": "quote reframe",
+    "lane": "news"
+  },
+  "scores": {
+    "hook": 8,
+    "surprise": 8,
+    "emotion": 7,
+    "shareability": 7,
+    "talkability": 7,
+    "no_context": 8,
+    "freshness": 7
+  },
+  "sources": [
+    {
+      "name": "Oregon Health & Science University via EurekAlert",
+      "url": "https://www.eurekalert.org/news-releases/1152682"
+    },
+    {
+      "name": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm"
+    },
+    {
+      "name": "Science Advances",
+      "url": "https://doi.org/10.1126/sciadv.aei4634"
+    }
+  ],
+  "verification": "OHSU release (Nov 20, 2026, EurekAlert) and ScienceDaily (Nov 30, 2026): paper 'Denoised vibrometry reveals non-canonical filtering at the apex of the cochlea', Science Advances; guinea pigs; optical coherence tomography (used in eye exams) plus new noise-cancelling processing; low-frequency sounds produced vibrations in multiple widely separated regions at nearly the same time, often synchronized over large distances; textbook view: cochlea works like a piano keyboard, high frequencies at one end, low at the other; Georg von Bekesy won the 1961 Nobel for this place code; cochlear implants are built around the place code (Burwood quote); study does not invalidate Bekesy, says mechanisms are more sophisticated, particularly for low frequencies; low frequencies essential for interpreting speech; Trussell quote on brain differentiating frequencies without a map. Partners: Linkoping, Michigan, Washington. Wording kept to 'may', 'low sounds', no claim that the theory is overturned.",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "HEARING",
+      "headline": "For low notes, your ear may not be a piano.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Human_ear_%28teaching_model_showing_internal_mechanisms%29.jpg/3840px-Human_ear_%28teaching_model_showing_internal_mechanisms%29.jpg",
+        "credit": "Photo: teaching model of the human ear. Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva / Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "Textbooks say the cochlea, the snail-shaped organ that hears, works like a piano keyboard.\nHigh notes shake one end. Low notes shake the other.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Piano_keys_close_up.jpg/3840px-Piano_keys_close_up.jpg",
+        "credit": "Illustrative photo: piano keys. Puikstekend / Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "That map won Hungarian-American scientist Georg von Békésy the 1961 Nobel Prize.\nCochlear implants are still designed around it.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Gy%C3%B6rgy_B%C3%A9k%C3%A9sy%2C_Eger.JPG/1920px-Gy%C3%B6rgy_B%C3%A9k%C3%A9sy%2C_Eger.JPG",
+        "credit": "Photo: Békésy memorial plaque in Eger, Hungary. Rakás / Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "full",
+      "text": "A team led by Oregon Health & Science University used OCT, a laser scan from eye exams, on guinea pig ears.\nLow sounds shook far-apart spots at nearly the same time.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/ESA_astronaut_Sophie_Adenot_shows_off_the_Optical_Coherence_Tomography_machine_%28iss074e0433179%29.jpg/3840px-ESA_astronaut_Sophie_Adenot_shows_off_the_Optical_Coherence_Tomography_machine_%28iss074e0433179%29.jpg",
+        "credit": "Photo: an OCT eye scanner aboard the space station. NASA / Wikimedia Commons, public domain"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "Low sounds carry much of what makes speech understandable.\nThe researchers say implants may need richer patterns, not just the right spot.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Cochlear_Implant%2C_by_MedEl.jpg/1920px-Cochlear_Implant%2C_by_MedEl.jpg",
+        "credit": "Photo: a cochlear implant. Thomas.haslwanter / Wikimedia Commons, CC BY-SA 4.0"
+      }
+    },
+    {
+      "type": "end",
+      "text": "Békésy wasn't wrong, the team stresses. The map is just incomplete.\nOHSU's Larry Trussell: \"The brain appears to have mechanisms that are able to differentiate frequencies without having a map.\""
+    }
+  ],
+  "caption": "Hum a low note and, it turns out, your inner ear may not answer from just one spot.\n\nFor more than 60 years, the textbook picture of hearing has been a keyboard. Inside the cochlea, the spiral organ of the inner ear, high pitches make one end vibrate and low pitches the other. Georg von Békésy won the 1961 Nobel Prize in Physiology or Medicine for showing it.\n\nA new study in Science Advances, led by Oregon Health & Science University with partners in Sweden, Michigan and Washington, looked closer at low sounds, which are hard to measure. The team used optical coherence tomography, the light-based scan behind many eye exams, plus new noise-filtering math, in guinea pigs. Low sounds made widely separated parts of the cochlea move together, often in sync.\n\nThat matters because cochlear implants send sound to different spots along the cochlea, following the keyboard idea. \"Our study suggests the optimal pattern of stimulation by electrodes in a cochlear implant may be more complex than just where and how intensely it's being stimulated,\" says lead author George Burwood.\n\nThe researchers say Békésy's discovery still stands. The ear is just doing more than one trick.\n\nSource: Oregon Health & Science University, Science Advances, ScienceDaily",
+  "hashtags": [
+    "#science",
+    "#hearing",
+    "#neuroscience",
+    "#brain"
+  ]
+}

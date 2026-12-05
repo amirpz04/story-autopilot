@@ -1,0 +1,107 @@
+{
+  "id": "2026-12-05-01",
+  "date": "2026-12-05",
+  "slot": null,
+  "reel_slot": 3,
+  "title": "Ex-NASA contractor pleads guilty to stealing a $40,000 VIPER Moon rover test wheel and listing it on Facebook Marketplace for $2,000",
+  "category": "space",
+  "variety_exception": "The plan drew tech, but this NASA theft case was the clearest, most shareable story of the week, and no other space story runs today.",
+  "tags": {
+    "headline": "price contrast",
+    "end": "deadpan callback",
+    "lane": "news"
+  },
+  "scores": {
+    "hook": 9,
+    "surprise": 9,
+    "emotion": 8,
+    "shareability": 9,
+    "talkability": 8,
+    "no_context": 9,
+    "freshness": 8
+  },
+  "sources": [
+    {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/news/nasa-contractor-admits-stealing-lunar-rover-wheel-listing-facebook-marketplace/"
+    },
+    {
+      "name": "Space.com",
+      "url": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook"
+    }
+  ],
+  "verification": "US Attorney's Office SDTX release (Dec 3, 2026) as quoted by CBS News, Space.com and The Verge (justice.gov page itself returned 401): Christopher Garcia, 28, former NASA contractor, pleaded guilty to theft of government property (Space.com: plea entered Dec 2); in June 2025 he listed a VIPER wheel on Facebook Marketplace for $2,000; estimated value over $40,000; a NASA employee found the listing and reported it to authorities at Johnson Space Center; he deleted the listing and law enforcement identified him; sentencing Feb 25, 2027 (Judge David Hittner); up to 10 years and $250,000 fine; on bond. CBS: USAO spokesperson said it was a test wheel, not flight hardware. Verge/Space.com citing Houston Chronicle: he worked in a vacuum chamber where NASA tested the rover; he returned the treads, other parts still missing. Space.com: NASA canceled VIPER in 2024 after spending a reported $450 million; Blue Origin tasked Sept 2025; landing at the south pole no earlier than late 2027; mission hunts water ice.",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "MARKETPLACE",
+      "headline": "A $40,000 Moon rover wheel. Listed for $2,000.",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/VIPER_lunar_rover.jpg",
+        "credit": "Illustration: NASA's VIPER rover on the Moon. NASA / Wikimedia Commons, public domain"
+      }
+    },
+    {
+      "type": "text",
+      "layout": "split",
+      "text": "In June 2025, a wheel from NASA's VIPER Moon rover went up for sale on Facebook Marketplace.\nIt was a test wheel. Prosecutors put its value at over $40,000.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Volatiles_Investigating_Polar_Exploration_Rover_%28Viper%29_%28GRC-2021-C-00722%29.jpg/3840px-Volatiles_Investigating_Polar_Exploration_Rover_%28Viper%29_%28GRC-2021-C-00722%29.jpg",
+        "credit": "Photo: a VIPER test rover at NASA Glenn, 2021. NASA/GRC/Bridget Caswell / Wikimedia Commons, public domain",
+        "focus": [
+          0.3,
+          0.65
+        ],
+        "marks": [
+          {
+            "type": "circle",
+            "at": [
+              0.255,
+              0.71
+            ],
+            "r": 0.08,
+            "label": "Test-rover wheel",
+            "side": "r"
+          }
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "layout": "full",
+      "text": "A NASA employee spotted the ad and reported it to Johnson Space Center in Houston.\nThe seller deleted it. Investigators found him anyway.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Aerial_photograph_of_Johnson_Space_Center_facilities_%281%29.jpg/3840px-Aerial_photograph_of_Johnson_Space_Center_facilities_%281%29.jpg",
+        "credit": "Photo: Johnson Space Center, Houston. NASA/Bill Stafford / Wikimedia Commons, public domain"
+      }
+    },
+    {
+      "type": "text",
+      "text": "The seller: Christopher Garcia, 28, a former NASA contractor who worked where the rover was tested.\nOn December 2, 2026, he pleaded guilty to theft of government property."
+    },
+    {
+      "type": "text",
+      "layout": "full",
+      "text": "VIPER is built to hunt for ice at the Moon's south pole.\nNASA canceled it in 2024, then revived it. It's now set to land in late 2027.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/LRO_WAC_South_Pole_Mosaic.jpg/3840px-LRO_WAC_South_Pole_Mosaic.jpg",
+        "credit": "Image: the Moon's south pole. NASA/GSFC/Arizona State University / Wikimedia Commons, public domain"
+      }
+    },
+    {
+      "type": "end",
+      "text": "He gave back the treads. Other parts are still missing.\nSentencing is February 25, 2027: up to 10 years in federal prison.\nLesson: NASA people shop Marketplace too."
+    }
+  ],
+  "caption": "The asking price was a 95% discount. That's what gave it away.\n\nIn June 2025, a wheel from VIPER, NASA's Moon rover, was listed on Facebook Marketplace for $2,000. Prosecutors estimate it was worth more than $40,000. A NASA employee found the listing and reported it to authorities at Johnson Space Center in Houston. The seller took the ad down, but investigators identified him anyway.\n\nHe is Christopher Garcia, 28, a former NASA contractor. According to the Houston Chronicle, he worked in a vacuum chamber where NASA was testing the rover. On December 2, 2026, he pleaded guilty to theft of government property. The US Attorney's Office says it was a test wheel, not one meant to fly. He returned the treads; other parts are still missing.\n\nVIPER has had a rough ride of its own. NASA canceled it in 2024 after spending a reported $450 million, then revived it. Blue Origin is now set to land it near the Moon's south pole in late 2027 to look for water ice.\n\nGarcia faces up to 10 years in prison and a $250,000 fine at sentencing in February.\n\nSource: CBS News, Space.com, The Verge, US Attorney's Office",
+  "hashtags": [
+    "#NASA",
+    "#space",
+    "#moon",
+    "#truecrime"
+  ]
+}
